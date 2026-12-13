@@ -14,7 +14,7 @@ The abstract learning-core mascot is Nachik's only logo. See the [brand foundati
 
 Prototype 0.1 established an offline, trainable arithmetic-classification experiment. Milestone 2 adds nonlinear Boolean programs, semantic duplicate protection, six curriculum controls, separate development/final evaluation, and a held-out composition stress test. These are small synthetic learners, not an LLM, an autonomous research system, or a verified contest entry.
 
-The [Self-Teacher requirements could not be verified](docs/contest-verification.md). No deadline, eligibility, prize, scoring rule, or compliance claim is assumed. [Research and implementation plan](docs/research-plan.md).
+The [official Self-Teacher page has now been verified](docs/contest-verification.md): entries are open, but Nachik is not yet contest compliant and has not entered. Checker access and several implementation details remain unresolved. [Research and implementation plan](docs/research-plan.md).
 
 ## Milestone 2: cross-domain controls
 

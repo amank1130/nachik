@@ -1,35 +1,27 @@
-# Self-Teacher contest verification
+# Self-Teacher verification
 
-Checked: December 13, 2026 (Asia/Kolkata). Status: **requirements could not be verified**.
+Checked December 13, 2026 (Asia/Kolkata). **Official page retrieved successfully: entries open. Nachik has not entered.**
 
-## Evidence
+Source: https://bennylabs.org/prizes/self-teacher/
 
-1. The supplied official URL, <https://bennylabs.org/prizes/self-teacher/>, was inaccessible through the web retrieval tool. Variants with/without the trailing slash and with `www` were also inaccessible. These failures do not establish that the contest is cancelled or nonexistent.
-2. A direct HTTPS request from the local machine failed DNS resolution. No rules text was obtained from that attempt.
-3. Exact-title and exact-URL searches did not return a usable copy of Self-Teacher rules.
-4. The accessible [official Programs page](https://bennylabs.org/programs/) says workshops, grants, and prizes are future aims and that no open award round is announced. Its displayed information may lag newer contest announcements.
-5. Recent indexed announcements describe other Benny Labs challenges, including [Never Forget](https://discuss.huggingface.co/t/never-forget-challenge-teach-an-ai-new-facts-round-after-round-with-no-notes-on-the-side/193715) and [Tiny Brain](https://discuss.pytorch.org/t/tiny-brain-challenge-build-the-smallest-ai-that-still-passes-school-offline/226278). Their rules must not be substituted for Self-Teacher rules.
+Direct HTTPS returned HTTP 200; the web retrieval tool still failed. Earlier access failures were insufficient evidence about availability. A local HTML snapshot is retained outside the repository; SHA-256: `85e7f47d2b125684b861a9de3600978c3d65a3fdea6316a5cdd0a861c8b01710`.
 
-Conclusion: there is conflicting or incomplete public evidence. We cannot responsibly certify current availability, entry eligibility, or technical compliance.
+## Verified rules summary
 
-## Requirements matrix
+- Prestige, no cash award. Rules may change; arrival-day rules apply.
+- Head Start: organizer-provided OLMo-2 1B; code and Tock; up to four hours. Score averages each subject's improvement over the better of untouched and coin-flip controls. Current record 24.1; record step 8 points.
+- Head Start program: at most 64 KB; packed information below 4,500 bytes. No outside data/models, embedded solvers, internet, or exam leakage.
+- From Zero: untrained entry at most 100 KB; only Tock checker feedback. Reach 75% with fewer questions; 24 hours on one standard GPU. Current median record 2.93 million questions. Coin-flip copy must remain at zero.
+- Entry: email b@bennylabs.org, subject `Self-Teacher entry`, with files link, run instructions, leaderboard name/photo. Publication optional.
 
-| Requirement | Verification | Consequence |
-|---|---|---|
-| Entries open; deadline; timezone | Unknown | No deadline or entry commitment is assumed. |
-| Indian residents; individual/team eligibility; age | Unknown | Participation eligibility remains open. |
-| Goal and accepted definition of self-teaching | Unknown | Prototype is independent research. |
-| Scoring, baseline, required improvement | Unknown | Local metrics cannot be called contest scores. |
-| Required task domains and benchmark splits | Unknown | Synthetic arithmetic domain is provisional. |
-| Weights vs memory updates; pretrained models | Unknown | First prototype explicitly learns numerical weights. |
-| Outside data, labels, teachers, validators | Unknown | Labels come from a local deterministic checker; permissibility unconfirmed. |
-| Hardware, runtime, file size, internet limits | Unknown | Local CPU run is evidence of feasibility only. |
-| Reproducibility and submission interface | Unknown | We retain configs, source hashes, traces, and artifacts. |
-| Licensing, ownership, disclosure, publication | Unknown | No contest-related rights or publicity terms accepted. |
-| Prize and entry fee | Unknown | No award amount or payment is assumed. |
+## Unresolved details
 
-## Recheck before a contest-specific milestone
+No deadline, country/age eligibility, precise GPU specification, or executable checker interface was located on the page. Public checker/example release remains described as forthcoming. Tock counts conflict: Head Start says 100 per edition, while From Zero refers to the same 200 programs. The later FAQ also retains older results. These need clarification before claiming compliance.
 
-Obtain accessible official rules, save a dated copy and SHA-256 fingerprint, and fill every matrix row from that source. Confirm the submission interface before implementing a contest adapter. Organizer clarification and entry submission are separate from publishing this independent prototype.
+## Nachik assessment and next milestone
 
-No entry has been submitted and no organizer has been contacted.
+Current arithmetic/Boolean experiments are independent preliminary research. They are not contest scores or a submission-ready implementation: training consumes correct labels, uses local symbolic verifiers, lacks Tock/code tasks and coin-flip controls, and has no audited contest-sized entry.
+
+Recommend investigating From Zero first because Nachik already studies small learners. Next: obtain the official checker/interface; isolate a feedback-only training API; add matched real-checker, coin-flip and untouched controls; preregister checker-query accounting and hidden evaluation; audit the entry size and absence of embedded task semantics. Do not invent a Tock interpreter from the page's description and call it official.
+
+No organizer has been contacted and no entry submitted. Publishing to GitHub does not enter the challenge.
