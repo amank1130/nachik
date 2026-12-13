@@ -1,0 +1,3 @@
+# Preserve source and recorded-artifact bytes so SHA-256 commitments survive clones.
+* -text
+*.png binary

@@ -1,0 +1,4381 @@
+{
+  "config_sha256": "d0dc06d6d3b35be4b4858427c36ba51daccc564962901bc595f32e02753e3605",
+  "schema_version": 2,
+  "scores": [
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 18,
+            "guided_candidates": 97,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 333,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.923828125,
+            "brier_score": 0.0654947793854188,
+            "correct": 473,
+            "count": 512,
+            "log_loss": 0.23737817868115468
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 11,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 314,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.935546875,
+            "brier_score": 0.058961844435650265,
+            "correct": 479,
+            "count": 512,
+            "log_loss": 0.22258099940967038
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.876953125,
+            "brier_score": 0.1113999363254562,
+            "correct": 449,
+            "count": 512,
+            "log_loss": 0.3778646535996646
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 13,
+            "guided_candidates": 91,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 322,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.9765625,
+            "brier_score": 0.05449409159617161,
+            "correct": 500,
+            "count": 512,
+            "log_loss": 0.21603450458860157
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.47265625,
+            "brier_score": 0.49150423588049214,
+            "correct": 242,
+            "count": 512,
+            "log_loss": 1.9979628031592764
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 46,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 314,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.779296875,
+            "brier_score": 0.1248971893051143,
+            "correct": 399,
+            "count": 512,
+            "log_loss": 0.365623578169866
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 12,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 337,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.9453125,
+            "brier_score": 0.05831655661887335,
+            "correct": 484,
+            "count": 512,
+            "log_loss": 0.2242698982415219
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "61d8f1b7fc4c7b1485cb37a81a4a818087fd1dcbd1bf84679fdcfc610f80ad27",
+      "evaluation_label_calls": 512,
+      "seed": 307,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 16,
+            "guided_candidates": 99,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 305,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.857421875,
+            "brier_score": 0.09290354077157739,
+            "correct": 439,
+            "count": 512,
+            "log_loss": 0.2985722795749423
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 10,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 306,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.873046875,
+            "brier_score": 0.08397210366029058,
+            "correct": 447,
+            "count": 512,
+            "log_loss": 0.2788608930008381
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.884765625,
+            "brier_score": 0.1136823876359465,
+            "correct": 453,
+            "count": 512,
+            "log_loss": 0.38647467387908474
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 3,
+            "guided_candidates": 93,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 312,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.919921875,
+            "brier_score": 0.06409431063779954,
+            "correct": 471,
+            "count": 512,
+            "log_loss": 0.23332892449658008
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.47265625,
+            "brier_score": 0.4502551451672153,
+            "correct": 242,
+            "count": 512,
+            "log_loss": 1.5421727318518794
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 21,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 306,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.953125,
+            "brier_score": 0.06170145374304503,
+            "correct": 488,
+            "count": 512,
+            "log_loss": 0.23180462227287918
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 6,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 311,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.98828125,
+            "brier_score": 0.05285551622219101,
+            "correct": 506,
+            "count": 512,
+            "log_loss": 0.2131766785037021
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "f6812fae2bd24889365573f4eeee16793380339b1aba60641f8406645733d0dd",
+      "evaluation_label_calls": 512,
+      "seed": 311,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 21,
+            "guided_candidates": 104,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 341,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.791015625,
+            "brier_score": 0.11496684690925986,
+            "correct": 405,
+            "count": 512,
+            "log_loss": 0.33790029760443896
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 10,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 317,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.900390625,
+            "brier_score": 0.07519013586630592,
+            "correct": 461,
+            "count": 512,
+            "log_loss": 0.2536253077150947
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.73046875,
+            "brier_score": 0.16020451990354018,
+            "correct": 374,
+            "count": 512,
+            "log_loss": 0.48222961321390995
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 11,
+            "guided_candidates": 108,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 324,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.9609375,
+            "brier_score": 0.05379955366513315,
+            "correct": 492,
+            "count": 512,
+            "log_loss": 0.2095500504129318
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.51171875,
+            "brier_score": 0.46113124106049797,
+            "correct": 262,
+            "count": 512,
+            "log_loss": 1.8824113573098056
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 38,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 317,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.923828125,
+            "brier_score": 0.06767520664105733,
+            "correct": 473,
+            "count": 512,
+            "log_loss": 0.24735739055785777
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 8,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 334,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.9765625,
+            "brier_score": 0.050149036857472414,
+            "correct": 500,
+            "count": 512,
+            "log_loss": 0.20292437158856366
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "d99de8b8ed1851b764d42d073b2ff12b569eda1a8c476ec59deaf2fffb912750",
+      "evaluation_label_calls": 512,
+      "seed": 313,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 22,
+            "guided_candidates": 104,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 342,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.953125,
+            "brier_score": 0.05620590999680037,
+            "correct": 488,
+            "count": 512,
+            "log_loss": 0.21456898498566643
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 5,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 316,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.8515625,
+            "brier_score": 0.09307129211136131,
+            "correct": 436,
+            "count": 512,
+            "log_loss": 0.2904423098688682
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.900390625,
+            "brier_score": 0.10610882258287659,
+            "correct": 461,
+            "count": 512,
+            "log_loss": 0.3693820375839187
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 6,
+            "guided_candidates": 110,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 344,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.880859375,
+            "brier_score": 0.08075790716559274,
+            "correct": 451,
+            "count": 512,
+            "log_loss": 0.26807479144729823
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.505859375,
+            "brier_score": 0.43425580501809585,
+            "correct": 259,
+            "count": 512,
+            "log_loss": 1.5707628223217462
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 23,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 316,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.90625,
+            "brier_score": 0.06493809585985585,
+            "correct": 464,
+            "count": 512,
+            "log_loss": 0.2307008109885283
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 16,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 317,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.96484375,
+            "brier_score": 0.0506909172940044,
+            "correct": 494,
+            "count": 512,
+            "log_loss": 0.2002942329378426
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "621efe9b312c37234b7dc983a0aad00c74c9519a2e0d8e70a43c0b702eb8d309",
+      "evaluation_label_calls": 512,
+      "seed": 317,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 13,
+            "guided_candidates": 105,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 307,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.87890625,
+            "brier_score": 0.09391691914057847,
+            "correct": 450,
+            "count": 512,
+            "log_loss": 0.3079222993321745
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 6,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 319,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.904296875,
+            "brier_score": 0.07317482989944572,
+            "correct": 463,
+            "count": 512,
+            "log_loss": 0.24806501719342064
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.904296875,
+            "brier_score": 0.1077575979535006,
+            "correct": 463,
+            "count": 512,
+            "log_loss": 0.3748263274645577
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 10,
+            "guided_candidates": 97,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 324,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.923828125,
+            "brier_score": 0.06119278085731939,
+            "correct": 473,
+            "count": 512,
+            "log_loss": 0.2233920838880633
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.53125,
+            "brier_score": 0.4427193297633815,
+            "correct": 272,
+            "count": 512,
+            "log_loss": 1.8010173316247766
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 12,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 319,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.970703125,
+            "brier_score": 0.05257524272109569,
+            "correct": 497,
+            "count": 512,
+            "log_loss": 0.2084670523557429
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 12,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 326,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.982421875,
+            "brier_score": 0.052485451358608735,
+            "correct": 503,
+            "count": 512,
+            "log_loss": 0.21054459540918546
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "2aa4425d886cf309b2b77afee6ea62fccb54424ca4400f099b3bedc438f6c59f",
+      "evaluation_label_calls": 512,
+      "seed": 331,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 26,
+            "guided_candidates": 95,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 311,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.947265625,
+            "brier_score": 0.058758937991777394,
+            "correct": 485,
+            "count": 512,
+            "log_loss": 0.22341612822452114
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 8,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 293,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.97265625,
+            "brier_score": 0.051438897089582804,
+            "correct": 498,
+            "count": 512,
+            "log_loss": 0.2061055672620961
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.8828125,
+            "brier_score": 0.10958326324678577,
+            "correct": 452,
+            "count": 512,
+            "log_loss": 0.3743739249541771
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 8,
+            "guided_candidates": 85,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 323,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.93359375,
+            "brier_score": 0.06290500413096126,
+            "correct": 478,
+            "count": 512,
+            "log_loss": 0.2246417223918164
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.49609375,
+            "brier_score": 0.45238873752349645,
+            "correct": 254,
+            "count": 512,
+            "log_loss": 1.6428537034021367
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 16,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 293,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.953125,
+            "brier_score": 0.05302078258625608,
+            "correct": 488,
+            "count": 512,
+            "log_loss": 0.2063557595206367
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 6,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 295,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.947265625,
+            "brier_score": 0.05737218127212083,
+            "correct": 485,
+            "count": 512,
+            "log_loss": 0.2164154982386928
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "28b4b7af2a4a5ef80acfba02fa3a1b1c378c18348c9566c59be2ebe3b6a79b5a",
+      "evaluation_label_calls": 512,
+      "seed": 337,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 14,
+            "guided_candidates": 67,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 303,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.833984375,
+            "brier_score": 0.09970574634190131,
+            "correct": 427,
+            "count": 512,
+            "log_loss": 0.3057358291736586
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 7,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 318,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.912109375,
+            "brier_score": 0.0613640514461657,
+            "correct": 467,
+            "count": 512,
+            "log_loss": 0.22184094266834484
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.984375,
+            "brier_score": 0.09130317976133358,
+            "correct": 504,
+            "count": 512,
+            "log_loss": 0.3349020316631835
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 4,
+            "guided_candidates": 84,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 321,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.962890625,
+            "brier_score": 0.051356595333344794,
+            "correct": 493,
+            "count": 512,
+            "log_loss": 0.2012169828858208
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 1,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 72,
+            "proposals": 209,
+            "unique_labeled_tasks": 56,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.48046875,
+            "brier_score": 0.4626565800804782,
+            "correct": 246,
+            "count": 512,
+            "log_loss": 1.7232015226703985
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 5,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 318,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.94140625,
+            "brier_score": 0.05649018055649466,
+            "correct": 482,
+            "count": 512,
+            "log_loss": 0.20975573988365187
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 5,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 301,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.9765625,
+            "brier_score": 0.05022620914157411,
+            "correct": 500,
+            "count": 512,
+            "log_loss": 0.20082244756963732
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "2a42d35efe036d819d748b2c8abb5d36adaa1a49bf1e3ef12154101b101a615a",
+      "evaluation_label_calls": 512,
+      "seed": 347,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 22,
+            "guided_candidates": 85,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 326,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.9296875,
+            "brier_score": 0.06758746797502353,
+            "correct": 476,
+            "count": 512,
+            "log_loss": 0.23765859922764088
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 5,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 323,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.958984375,
+            "brier_score": 0.04812417149438062,
+            "correct": 491,
+            "count": 512,
+            "log_loss": 0.18967169173118387
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.92578125,
+            "brier_score": 0.09167639180166615,
+            "correct": 474,
+            "count": 512,
+            "log_loss": 0.33315602089534574
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 6,
+            "guided_candidates": 86,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 323,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.970703125,
+            "brier_score": 0.048313507417193466,
+            "correct": 497,
+            "count": 512,
+            "log_loss": 0.19229397248921967
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.521484375,
+            "brier_score": 0.38243760318358194,
+            "correct": 267,
+            "count": 512,
+            "log_loss": 1.2564000496754923
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 10,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 323,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.927734375,
+            "brier_score": 0.05846371750573832,
+            "correct": 475,
+            "count": 512,
+            "log_loss": 0.21124269268085316
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 8,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 308,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.955078125,
+            "brier_score": 0.049905108928686,
+            "correct": 489,
+            "count": 512,
+            "log_loss": 0.19794141212168337
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "92782e0971018fe62263c8eaeb5cc8e172b6f3740a9540d08b0f6012d2f3388f",
+      "evaluation_label_calls": 512,
+      "seed": 349,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 23,
+            "guided_candidates": 98,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 319,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.931640625,
+            "brier_score": 0.06316966636420816,
+            "correct": 477,
+            "count": 512,
+            "log_loss": 0.23128071212645052
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 13,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 327,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.9375,
+            "brier_score": 0.05656857121362149,
+            "correct": 480,
+            "count": 512,
+            "log_loss": 0.2144996889584097
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.8203125,
+            "brier_score": 0.12262578468112975,
+            "correct": 420,
+            "count": 512,
+            "log_loss": 0.4038403570957329
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 4,
+            "guided_candidates": 90,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 325,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.9296875,
+            "brier_score": 0.06192969231088162,
+            "correct": 476,
+            "count": 512,
+            "log_loss": 0.22775673208954564
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.49609375,
+            "brier_score": 0.46900969237354634,
+            "correct": 254,
+            "count": 512,
+            "log_loss": 1.8150256466930341
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 327,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.8984375,
+            "brier_score": 0.08130091358045587,
+            "correct": 460,
+            "count": 512,
+            "log_loss": 0.2769887299663181
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 8,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 311,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.931640625,
+            "brier_score": 0.06181556153856911,
+            "correct": 477,
+            "count": 512,
+            "log_loss": 0.22603375543655024
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "1ef88abca9cb933721c63a232267adf4772432157d4a23ffb7c9acf1d72b18de",
+      "evaluation_label_calls": 512,
+      "seed": 353,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 16,
+            "guided_candidates": 76,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 320,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.857421875,
+            "brier_score": 0.08540522427421512,
+            "correct": 439,
+            "count": 512,
+            "log_loss": 0.279847208319236
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 5,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 335,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.904296875,
+            "brier_score": 0.07344756580137034,
+            "correct": 463,
+            "count": 512,
+            "log_loss": 0.2508961329635618
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.876953125,
+            "brier_score": 0.10888020369619422,
+            "correct": 449,
+            "count": 512,
+            "log_loss": 0.37159028882250794
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 6,
+            "guided_candidates": 88,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 330,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.892578125,
+            "brier_score": 0.07760218627480858,
+            "correct": 457,
+            "count": 512,
+            "log_loss": 0.2625827891306301
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 11,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 72,
+            "proposals": 228,
+            "unique_labeled_tasks": 56,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.708984375,
+            "brier_score": 0.18461291277705208,
+            "correct": 363,
+            "count": 512,
+            "log_loss": 0.5526976929441222
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 6,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 335,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.908203125,
+            "brier_score": 0.06613040814509064,
+            "correct": 465,
+            "count": 512,
+            "log_loss": 0.23506868313360546
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 4,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 339,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.939453125,
+            "brier_score": 0.06130832076498834,
+            "correct": 481,
+            "count": 512,
+            "log_loss": 0.2270304116736939
+          }
+        }
+      },
+      "domain": "arithmetic",
+      "evaluation_fingerprint": "ce333c2cd38c988cd03ca617df81d796c1d7a29c45cfb20e711d91450d9f80c7",
+      "evaluation_label_calls": 512,
+      "seed": 359,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 38,
+            "guided_candidates": 50,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 357,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6482758620689655,
+            "brier_score": 0.30406467280680466,
+            "correct": 94,
+            "count": 145,
+            "log_loss": 1.428332129629099
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 31,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 251,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5724137931034483,
+            "brier_score": 0.30279781670550115,
+            "correct": 83,
+            "count": 145,
+            "log_loss": 1.0337644071531304
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.7103448275862069,
+            "brier_score": 0.2321076838333358,
+            "correct": 103,
+            "count": 145,
+            "log_loss": 0.7625149364154241
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 68,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 308,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6896551724137931,
+            "brier_score": 0.2117519101307963,
+            "correct": 100,
+            "count": 145,
+            "log_loss": 0.6700732760465379
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5172413793103449,
+            "brier_score": 0.4265559977490307,
+            "correct": 75,
+            "count": 145,
+            "log_loss": 2.0855042818996834
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 245,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6344827586206897,
+            "brier_score": 0.2853311300395847,
+            "correct": 92,
+            "count": 145,
+            "log_loss": 0.994592021850322
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 43,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 263,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6413793103448275,
+            "brier_score": 0.27131038008628894,
+            "correct": 93,
+            "count": 145,
+            "log_loss": 0.9158021009165097
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 307,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 38,
+            "guided_candidates": 50,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 357,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5868055555555556,
+            "brier_score": 0.3248050901540233,
+            "correct": 169,
+            "count": 288,
+            "log_loss": 1.326588367514219
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 31,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 251,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6354166666666666,
+            "brier_score": 0.27287323856852885,
+            "correct": 183,
+            "count": 288,
+            "log_loss": 0.8389663959671709
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.4652777777777778,
+            "brier_score": 0.38178515815212594,
+            "correct": 134,
+            "count": 288,
+            "log_loss": 1.1974604851188806
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 68,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 308,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6284722222222222,
+            "brier_score": 0.27259390797986716,
+            "correct": 181,
+            "count": 288,
+            "log_loss": 0.8810937602463296
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5138888888888888,
+            "brier_score": 0.4301308378215167,
+            "correct": 148,
+            "count": 288,
+            "log_loss": 1.9509279105341233
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 245,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6180555555555556,
+            "brier_score": 0.2822004965630735,
+            "correct": 178,
+            "count": 288,
+            "log_loss": 0.9857461770309316
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 43,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 263,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6354166666666666,
+            "brier_score": 0.2686803291945321,
+            "correct": 183,
+            "count": 288,
+            "log_loss": 0.9201460326310423
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 307,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 61,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 339,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6206896551724138,
+            "brier_score": 0.31135468740123234,
+            "correct": 90,
+            "count": 145,
+            "log_loss": 1.359193791206836
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 37,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 247,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6344827586206897,
+            "brier_score": 0.2995306595064597,
+            "correct": 92,
+            "count": 145,
+            "log_loss": 1.1114860508513895
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.593103448275862,
+            "brier_score": 0.27387014567319723,
+            "correct": 86,
+            "count": 145,
+            "log_loss": 0.8569911348927536
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 39,
+            "guided_candidates": 69,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 320,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6206896551724138,
+            "brier_score": 0.27880096813048805,
+            "correct": 90,
+            "count": 145,
+            "log_loss": 0.9299682623920497
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.496551724137931,
+            "brier_score": 0.431794102989323,
+            "correct": 72,
+            "count": 145,
+            "log_loss": 2.1167906463168134
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 43,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 237,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7310344827586207,
+            "brier_score": 0.20575320584469733,
+            "correct": 106,
+            "count": 145,
+            "log_loss": 0.8260405576294442
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 38,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 230,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6758620689655173,
+            "brier_score": 0.2960851243775507,
+            "correct": 98,
+            "count": 145,
+            "log_loss": 1.2220231566181559
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 311,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 61,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 339,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6736111111111112,
+            "brier_score": 0.26312211982820916,
+            "correct": 194,
+            "count": 288,
+            "log_loss": 0.9760826715895453
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 37,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 247,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5590277777777778,
+            "brier_score": 0.32673145998967257,
+            "correct": 161,
+            "count": 288,
+            "log_loss": 1.0717537589171056
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.5763888888888888,
+            "brier_score": 0.3028646454234671,
+            "correct": 166,
+            "count": 288,
+            "log_loss": 0.9452962701572891
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 39,
+            "guided_candidates": 69,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 320,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5763888888888888,
+            "brier_score": 0.329414170303154,
+            "correct": 166,
+            "count": 288,
+            "log_loss": 1.1760662151395926
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5798611111111112,
+            "brier_score": 0.37859118417823656,
+            "correct": 167,
+            "count": 288,
+            "log_loss": 1.807760817818375
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 43,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 237,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6215277777777778,
+            "brier_score": 0.3136284822297099,
+            "correct": 179,
+            "count": 288,
+            "log_loss": 1.3120039575861402
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 38,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 230,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6805555555555556,
+            "brier_score": 0.2614975824710991,
+            "correct": 196,
+            "count": 288,
+            "log_loss": 1.1116463251236695
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 311,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 30,
+            "guided_candidates": 59,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 356,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6689655172413793,
+            "brier_score": 0.2658965733943247,
+            "correct": 97,
+            "count": 145,
+            "log_loss": 0.8704488277790906
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 33,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 254,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6344827586206897,
+            "brier_score": 0.2782644326495599,
+            "correct": 92,
+            "count": 145,
+            "log_loss": 1.0883846411748979
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.7034482758620689,
+            "brier_score": 0.24103941155685127,
+            "correct": 102,
+            "count": 145,
+            "log_loss": 0.8515384015258063
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 29,
+            "guided_candidates": 64,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 336,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6,
+            "brier_score": 0.2805545931912714,
+            "correct": 87,
+            "count": 145,
+            "log_loss": 0.8902807815917082
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6758620689655173,
+            "brier_score": 0.3034301830040766,
+            "correct": 98,
+            "count": 145,
+            "log_loss": 1.5302937824080414
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 45,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 254,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6827586206896552,
+            "brier_score": 0.26335207110597886,
+            "correct": 99,
+            "count": 145,
+            "log_loss": 1.0398350923610524
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 42,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 250,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7103448275862069,
+            "brier_score": 0.23895469536482886,
+            "correct": 103,
+            "count": 145,
+            "log_loss": 0.8856422869881685
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 313,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 30,
+            "guided_candidates": 59,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 356,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6597222222222222,
+            "brier_score": 0.2579942634375176,
+            "correct": 190,
+            "count": 288,
+            "log_loss": 0.8491573503940493
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 33,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 254,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5902777777777778,
+            "brier_score": 0.3237033463674508,
+            "correct": 170,
+            "count": 288,
+            "log_loss": 1.2899646816373649
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.5763888888888888,
+            "brier_score": 0.33783576934142134,
+            "correct": 166,
+            "count": 288,
+            "log_loss": 1.245033960018458
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 29,
+            "guided_candidates": 64,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 336,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5868055555555556,
+            "brier_score": 0.3513269278524394,
+            "correct": 169,
+            "count": 288,
+            "log_loss": 1.4766270914025652
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5486111111111112,
+            "brier_score": 0.40446628752574565,
+            "correct": 158,
+            "count": 288,
+            "log_loss": 2.0674995198217636
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 45,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 254,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6736111111111112,
+            "brier_score": 0.26084155809043785,
+            "correct": 194,
+            "count": 288,
+            "log_loss": 1.2465090962545156
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 42,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 250,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6111111111111112,
+            "brier_score": 0.32647782293943167,
+            "correct": 176,
+            "count": 288,
+            "log_loss": 1.3837851156923664
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 313,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 31,
+            "guided_candidates": 52,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 347,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.696551724137931,
+            "brier_score": 0.25058214517829025,
+            "correct": 101,
+            "count": 145,
+            "log_loss": 1.0728533614432976
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 40,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 235,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6689655172413793,
+            "brier_score": 0.2540425822720731,
+            "correct": 97,
+            "count": 145,
+            "log_loss": 0.8340849864559027
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.6896551724137931,
+            "brier_score": 0.2474088270076161,
+            "correct": 100,
+            "count": 145,
+            "log_loss": 0.9580576193712008
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 27,
+            "guided_candidates": 71,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 288,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7103448275862069,
+            "brier_score": 0.22728279409003813,
+            "correct": 103,
+            "count": 145,
+            "log_loss": 0.8190373007139212
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5655172413793104,
+            "brier_score": 0.39057716811842424,
+            "correct": 82,
+            "count": 145,
+            "log_loss": 2.0324319106958892
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 222,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.696551724137931,
+            "brier_score": 0.2531795802919119,
+            "correct": 101,
+            "count": 145,
+            "log_loss": 0.9904503688083937
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 230,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6620689655172414,
+            "brier_score": 0.2723847234938177,
+            "correct": 96,
+            "count": 145,
+            "log_loss": 1.0310796375741533
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 317,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 31,
+            "guided_candidates": 52,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 347,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6215277777777778,
+            "brier_score": 0.297570374715448,
+            "correct": 179,
+            "count": 288,
+            "log_loss": 1.1006216508013913
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 40,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 235,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5555555555555556,
+            "brier_score": 0.365473911203297,
+            "correct": 160,
+            "count": 288,
+            "log_loss": 1.4227178038847483
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.5833333333333334,
+            "brier_score": 0.32597697635259637,
+            "correct": 168,
+            "count": 288,
+            "log_loss": 1.1481844824154284
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 27,
+            "guided_candidates": 71,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 288,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6527777777777778,
+            "brier_score": 0.2780971345213754,
+            "correct": 188,
+            "count": 288,
+            "log_loss": 1.0872110053423885
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5277777777777778,
+            "brier_score": 0.4276755852662847,
+            "correct": 152,
+            "count": 288,
+            "log_loss": 2.2707715151204035
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 222,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5486111111111112,
+            "brier_score": 0.37372817098703975,
+            "correct": 158,
+            "count": 288,
+            "log_loss": 1.6199539353087933
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 230,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5902777777777778,
+            "brier_score": 0.35168269070768543,
+            "correct": 170,
+            "count": 288,
+            "log_loss": 1.4618889653933416
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 317,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 35,
+            "guided_candidates": 49,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 342,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6413793103448275,
+            "brier_score": 0.30978653325977984,
+            "correct": 93,
+            "count": 145,
+            "log_loss": 1.398560248228093
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 39,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 235,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6206896551724138,
+            "brier_score": 0.25510799799529726,
+            "correct": 90,
+            "count": 145,
+            "log_loss": 0.8147306978051789
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.6068965517241379,
+            "brier_score": 0.3645374384266792,
+            "correct": 88,
+            "count": 145,
+            "log_loss": 1.7151410248899315
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 62,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 300,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6758620689655173,
+            "brier_score": 0.2826313149983856,
+            "correct": 98,
+            "count": 145,
+            "log_loss": 1.1109669688363573
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6068965517241379,
+            "brier_score": 0.35413151866836484,
+            "correct": 88,
+            "count": 145,
+            "log_loss": 2.06148804478756
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 45,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 231,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6137931034482759,
+            "brier_score": 0.3102951866721424,
+            "correct": 89,
+            "count": 145,
+            "log_loss": 1.149410716536127
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 40,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 237,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6551724137931034,
+            "brier_score": 0.25436859675732415,
+            "correct": 95,
+            "count": 145,
+            "log_loss": 0.781915994200095
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 331,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 35,
+            "guided_candidates": 49,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 342,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6145833333333334,
+            "brier_score": 0.3242997049009128,
+            "correct": 177,
+            "count": 288,
+            "log_loss": 1.4605262556404504
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 39,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 235,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.53125,
+            "brier_score": 0.3426401566401884,
+            "correct": 153,
+            "count": 288,
+            "log_loss": 1.0827786465107687
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.5347222222222222,
+            "brier_score": 0.4035319863141308,
+            "correct": 154,
+            "count": 288,
+            "log_loss": 1.805848875397795
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 62,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 300,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6111111111111112,
+            "brier_score": 0.3216559729594324,
+            "correct": 176,
+            "count": 288,
+            "log_loss": 1.2576048178340509
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5868055555555556,
+            "brier_score": 0.3594072887519069,
+            "correct": 169,
+            "count": 288,
+            "log_loss": 1.9824309472326505
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 45,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 231,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.4930555555555556,
+            "brier_score": 0.4215446609758535,
+            "correct": 142,
+            "count": 288,
+            "log_loss": 1.7238542048449828
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 40,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 237,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6041666666666666,
+            "brier_score": 0.29109788791432795,
+            "correct": 174,
+            "count": 288,
+            "log_loss": 0.987419852632412
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 331,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 35,
+            "guided_candidates": 43,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 314,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7034482758620689,
+            "brier_score": 0.2276026228819785,
+            "correct": 102,
+            "count": 145,
+            "log_loss": 0.8112162168789936
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 235,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6551724137931034,
+            "brier_score": 0.2795869366348705,
+            "correct": 95,
+            "count": 145,
+            "log_loss": 0.9657497924000297
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.6275862068965518,
+            "brier_score": 0.2655602388626321,
+            "correct": 91,
+            "count": 145,
+            "log_loss": 0.8417495060508963
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 60,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 340,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6413793103448275,
+            "brier_score": 0.2678908242651366,
+            "correct": 93,
+            "count": 145,
+            "log_loss": 0.9351184621630917
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 8,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 75,
+            "proposals": 192,
+            "unique_labeled_tasks": 53,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.4482758620689655,
+            "brier_score": 0.4634558498703982,
+            "correct": 65,
+            "count": 145,
+            "log_loss": 1.9192268569439934
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 45,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 235,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6068965517241379,
+            "brier_score": 0.31790290023992346,
+            "correct": 88,
+            "count": 145,
+            "log_loss": 1.3722891612541503
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 244,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6482758620689655,
+            "brier_score": 0.24094592244275792,
+            "correct": 94,
+            "count": 145,
+            "log_loss": 0.7387026712902665
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 337,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 35,
+            "guided_candidates": 43,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 314,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6458333333333334,
+            "brier_score": 0.30318648952407745,
+            "correct": 186,
+            "count": 288,
+            "log_loss": 1.3026905411694976
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 235,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5243055555555556,
+            "brier_score": 0.36589461177113397,
+            "correct": 151,
+            "count": 288,
+            "log_loss": 1.3536143069399087
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.6388888888888888,
+            "brier_score": 0.2713000306996463,
+            "correct": 184,
+            "count": 288,
+            "log_loss": 0.8715265762740774
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 60,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 340,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6354166666666666,
+            "brier_score": 0.2736746576758416,
+            "correct": 183,
+            "count": 288,
+            "log_loss": 0.9078497575825413
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 8,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 75,
+            "proposals": 192,
+            "unique_labeled_tasks": 53,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5381944444444444,
+            "brier_score": 0.381266032183998,
+            "correct": 155,
+            "count": 288,
+            "log_loss": 1.6408906965910335
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 45,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 235,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5798611111111112,
+            "brier_score": 0.31668573593366506,
+            "correct": 167,
+            "count": 288,
+            "log_loss": 1.1411964148679574
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 244,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6388888888888888,
+            "brier_score": 0.2522190007298399,
+            "correct": 184,
+            "count": 288,
+            "log_loss": 0.7928294556144059
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 337,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 40,
+            "guided_candidates": 57,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 358,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6206896551724138,
+            "brier_score": 0.3097666816881104,
+            "correct": 90,
+            "count": 145,
+            "log_loss": 1.3306968829571666
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 33,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 266,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6344827586206897,
+            "brier_score": 0.3120331123387234,
+            "correct": 92,
+            "count": 145,
+            "log_loss": 1.3824931292295854
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.6068965517241379,
+            "brier_score": 0.28111973699931553,
+            "correct": 88,
+            "count": 145,
+            "log_loss": 0.9185388961433385
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 68,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 320,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6068965517241379,
+            "brier_score": 0.28812609766566466,
+            "correct": 88,
+            "count": 145,
+            "log_loss": 0.8866087909795967
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5310344827586206,
+            "brier_score": 0.39164912294963256,
+            "correct": 77,
+            "count": 145,
+            "log_loss": 1.7917937325267852
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 33,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 267,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6137931034482759,
+            "brier_score": 0.2995013298341208,
+            "correct": 89,
+            "count": 145,
+            "log_loss": 1.2914658322302763
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 243,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6413793103448275,
+            "brier_score": 0.2829130719037918,
+            "correct": 93,
+            "count": 145,
+            "log_loss": 1.0357250069966764
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 347,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 40,
+            "guided_candidates": 57,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 358,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5625,
+            "brier_score": 0.3817141170186901,
+            "correct": 162,
+            "count": 288,
+            "log_loss": 1.8015986951163265
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 33,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 266,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5034722222222222,
+            "brier_score": 0.4194743870439701,
+            "correct": 145,
+            "count": 288,
+            "log_loss": 1.8700717992381115
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.6319444444444444,
+            "brier_score": 0.2751858895282893,
+            "correct": 182,
+            "count": 288,
+            "log_loss": 0.9680564848781061
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 68,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 320,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.59375,
+            "brier_score": 0.2898699708991327,
+            "correct": 171,
+            "count": 288,
+            "log_loss": 0.8961837499616213
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6458333333333334,
+            "brier_score": 0.29665179768982414,
+            "correct": 186,
+            "count": 288,
+            "log_loss": 1.2909455353622876
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 33,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 267,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5520833333333334,
+            "brier_score": 0.3861867113305817,
+            "correct": 159,
+            "count": 288,
+            "log_loss": 1.8418170760355568
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 243,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6076388888888888,
+            "brier_score": 0.30198314110049435,
+            "correct": 175,
+            "count": 288,
+            "log_loss": 1.0365593868301213
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 347,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 48,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 397,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7103448275862069,
+            "brier_score": 0.23501638748249212,
+            "correct": 103,
+            "count": 145,
+            "log_loss": 0.9150589458524901
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 236,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7034482758620689,
+            "brier_score": 0.22339242413450683,
+            "correct": 102,
+            "count": 145,
+            "log_loss": 0.725360657887344
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.7310344827586207,
+            "brier_score": 0.21500994287608294,
+            "correct": 106,
+            "count": 145,
+            "log_loss": 0.7922761420459434
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 31,
+            "guided_candidates": 77,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 319,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6758620689655173,
+            "brier_score": 0.2610063327947442,
+            "correct": 98,
+            "count": 145,
+            "log_loss": 1.059467324811243
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6,
+            "brier_score": 0.32210348233872815,
+            "correct": 87,
+            "count": 145,
+            "log_loss": 1.337172616903617
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 239,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7448275862068966,
+            "brier_score": 0.2210509925780164,
+            "correct": 108,
+            "count": 145,
+            "log_loss": 1.202919130903527
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 33,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 256,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5862068965517241,
+            "brier_score": 0.2847967498278618,
+            "correct": 85,
+            "count": 145,
+            "log_loss": 0.8726773457302663
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 349,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 48,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 397,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5798611111111112,
+            "brier_score": 0.33826606083168786,
+            "correct": 167,
+            "count": 288,
+            "log_loss": 1.3235627101227507
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 34,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 236,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5868055555555556,
+            "brier_score": 0.30325190490540677,
+            "correct": 169,
+            "count": 288,
+            "log_loss": 1.0685592466625096
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.5381944444444444,
+            "brier_score": 0.3472583152363916,
+            "correct": 155,
+            "count": 288,
+            "log_loss": 1.2025526532072341
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 31,
+            "guided_candidates": 77,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 319,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6493055555555556,
+            "brier_score": 0.26259644771060037,
+            "correct": 187,
+            "count": 288,
+            "log_loss": 0.8260857400053601
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6284722222222222,
+            "brier_score": 0.30577005077231323,
+            "correct": 181,
+            "count": 288,
+            "log_loss": 1.3616941716560482
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 239,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5833333333333334,
+            "brier_score": 0.359244021850499,
+            "correct": 168,
+            "count": 288,
+            "log_loss": 1.9151254557213488
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 33,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 256,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5034722222222222,
+            "brier_score": 0.3270949623462166,
+            "correct": 145,
+            "count": 288,
+            "log_loss": 0.9996341880518977
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 349,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 42,
+            "guided_candidates": 56,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 353,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.696551724137931,
+            "brier_score": 0.23731492295331705,
+            "correct": 101,
+            "count": 145,
+            "log_loss": 0.863503428985905
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 245,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6275862068965518,
+            "brier_score": 0.3080755267340798,
+            "correct": 91,
+            "count": 145,
+            "log_loss": 1.0259737944876586
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.7034482758620689,
+            "brier_score": 0.2156013605089186,
+            "correct": 102,
+            "count": 145,
+            "log_loss": 0.6483991330480979
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 38,
+            "guided_candidates": 71,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 304,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7172413793103448,
+            "brier_score": 0.22891384999025838,
+            "correct": 104,
+            "count": 145,
+            "log_loss": 0.8372463387971586
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5379310344827586,
+            "brier_score": 0.4167397293138281,
+            "correct": 78,
+            "count": 145,
+            "log_loss": 2.0177185153012145
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 43,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 246,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.593103448275862,
+            "brier_score": 0.3332799345533677,
+            "correct": 86,
+            "count": 145,
+            "log_loss": 1.3572056815407005
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 242,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6137931034482759,
+            "brier_score": 0.2897056016578468,
+            "correct": 89,
+            "count": 145,
+            "log_loss": 1.0323806480903408
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 353,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 42,
+            "guided_candidates": 56,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 353,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6006944444444444,
+            "brier_score": 0.28084323005276435,
+            "correct": 173,
+            "count": 288,
+            "log_loss": 0.9634973793994495
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 41,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 245,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6319444444444444,
+            "brier_score": 0.27199048760333566,
+            "correct": 182,
+            "count": 288,
+            "log_loss": 0.8346964882978374
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.6076388888888888,
+            "brier_score": 0.2654687252508536,
+            "correct": 175,
+            "count": 288,
+            "log_loss": 0.7870747724610273
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 38,
+            "guided_candidates": 71,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 304,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6354166666666666,
+            "brier_score": 0.27351087227895465,
+            "correct": 183,
+            "count": 288,
+            "log_loss": 0.9192479514038531
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 24,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 96,
+            "proposals": 192,
+            "unique_labeled_tasks": 32,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5,
+            "brier_score": 0.4258241011424593,
+            "correct": 144,
+            "count": 288,
+            "log_loss": 1.8205630795770655
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 43,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 246,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6875,
+            "brier_score": 0.24426760592548302,
+            "correct": 198,
+            "count": 288,
+            "log_loss": 0.9660004750557357
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 242,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6111111111111112,
+            "brier_score": 0.29296042719688625,
+            "correct": 176,
+            "count": 288,
+            "log_loss": 0.9320444654769702
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 353,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 46,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 301,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5655172413793104,
+            "brier_score": 0.3738428899051243,
+            "correct": 82,
+            "count": 145,
+            "log_loss": 1.7493084503449654
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 37,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 240,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.4896551724137931,
+            "brier_score": 0.39585880395304457,
+            "correct": 71,
+            "count": 145,
+            "log_loss": 1.4791093912219122
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.6137931034482759,
+            "brier_score": 0.3111697240448715,
+            "correct": 89,
+            "count": 145,
+            "log_loss": 1.3012569138382084
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 40,
+            "guided_candidates": 72,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 324,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6275862068965518,
+            "brier_score": 0.30511781539521976,
+            "correct": 91,
+            "count": 145,
+            "log_loss": 1.2846328298263998
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 15,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 73,
+            "proposals": 192,
+            "unique_labeled_tasks": 55,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5448275862068965,
+            "brier_score": 0.41764805400454824,
+            "correct": 79,
+            "count": 145,
+            "log_loss": 2.638394501081562
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 47,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 239,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6344827586206897,
+            "brier_score": 0.3203452686702421,
+            "correct": 92,
+            "count": 145,
+            "log_loss": 1.4538774180410734
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 47,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 245,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5793103448275863,
+            "brier_score": 0.28177924235421176,
+            "correct": 84,
+            "count": 145,
+            "log_loss": 0.8600867373334644
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "05f7ef861f2b876cd375a12da291cf8403f5baa76c114ed8d08665c5fef8e9b6",
+      "evaluation_label_calls": 145,
+      "seed": 359,
+      "split": "final",
+      "train_evaluation_overlap": 0
+    },
+    {
+      "arms": {
+        "failure_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 36,
+            "guided_candidates": 46,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 301,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6215277777777778,
+            "brier_score": 0.301854017439248,
+            "correct": 179,
+            "count": 288,
+            "log_loss": 1.2017359002763384
+          }
+        },
+        "fixed_curriculum": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 37,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 240,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5590277777777778,
+            "brier_score": 0.32562500373322123,
+            "correct": 161,
+            "count": 288,
+            "log_loss": 1.2138820872673692
+          }
+        },
+        "frozen": {
+          "ledger": {
+            "candidate_attempts": 0,
+            "label_calls": 32,
+            "proposals": 0,
+            "unique_labeled_tasks": 32,
+            "updates": 384
+          },
+          "metrics": {
+            "accuracy": 0.4722222222222222,
+            "brier_score": 0.44863203261332074,
+            "correct": 136,
+            "count": 288,
+            "log_loss": 2.075563788141247
+          }
+        },
+        "history_guided": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 40,
+            "guided_candidates": 72,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 324,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.7013888888888888,
+            "brier_score": 0.24923464575628954,
+            "correct": 202,
+            "count": 288,
+            "log_loss": 1.0703886716462945
+          }
+        },
+        "replay": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 15,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 73,
+            "proposals": 192,
+            "unique_labeled_tasks": 55,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5,
+            "brier_score": 0.4447478826733685,
+            "correct": 144,
+            "count": 288,
+            "log_loss": 2.37143928761416
+          }
+        },
+        "uncertainty": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 47,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 239,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.5833333333333334,
+            "brier_score": 0.3475983517537963,
+            "correct": 168,
+            "count": 288,
+            "log_loss": 1.7464896747820131
+          }
+        },
+        "uniform": {
+          "ledger": {
+            "candidate_attempts": 192,
+            "failed_attempts": 47,
+            "guided_candidates": 0,
+            "label_calls": 128,
+            "practice_repeated_keys": 0,
+            "proposals": 245,
+            "unique_labeled_tasks": 128,
+            "updates": 1536
+          },
+          "metrics": {
+            "accuracy": 0.6284722222222222,
+            "brier_score": 0.2618408472232307,
+            "correct": 181,
+            "count": 288,
+            "log_loss": 0.7988290996224173
+          }
+        }
+      },
+      "domain": "boolean_programs",
+      "evaluation_fingerprint": "56b144ddfc65abbb34845441ceb9996c26c76775187248ca52e822365b2296bf",
+      "evaluation_label_calls": 288,
+      "seed": 359,
+      "split": "composition",
+      "train_evaluation_overlap": 0
+    }
+  ],
+  "source_sha256": {
+    "__init__.py": "c0226d8ab6329707aa506d2c766d61ad7327afc49957d4a1ebb90c1dc1d3c02d",
+    "__main__.py": "176f1ded97e3b6b253047a70cc6e24924df7ada1fec18b46936f8c729c431675",
+    "domain.py": "9d492b4ed4d1b824b23b49d6d7e1f7c8fcc0bd36e8ea959bc551ad73c7708162",
+    "domains_v02.py": "b6c3faa167fcab4c5ea233390e3e809c3fd4a90a587b7d60896670954aa7e0d0",
+    "experiment.py": "a0bc5afe58dd64e6efad87fbd7a9e28303ecc645fdb5c4ff3d732255a8a80c62",
+    "learner.py": "6f348de6aca8ed5f9d6319fc95b0dc1f0f562337854a6ab91c0dcfd8129081b1",
+    "milestone2.py": "c0c20eb3c1134eeef742576c0ef1e46309f5abf0a04597ed8b8c64906ace12ba",
+    "students_v02.py": "f629bc75021594428c07e18b5746337047bc058d67adfd152a47681b3ece5cb9"
+  },
+  "stage": "final",
+  "summary": {
+    "arithmetic/final": {
+      "arms": {
+        "failure_guided": {
+          "mean_accuracy": 0.8904296875,
+          "mean_brier": 0.07981150391507603,
+          "mean_log_loss": 0.2674280517249884,
+          "mean_unique_labels": 128
+        },
+        "fixed_curriculum": {
+          "mean_accuracy": 0.9150390625,
+          "mean_brier": 0.06753134630181748,
+          "mean_log_loss": 0.23765885507714885,
+          "mean_unique_labels": 128
+        },
+        "frozen": {
+          "mean_accuracy": 0.8787109375,
+          "mean_brier": 0.11232220875884295,
+          "mean_log_loss": 0.3808639929172083,
+          "mean_unique_labels": 32
+        },
+        "history_guided": {
+          "mean_accuracy": 0.93515625,
+          "mean_brier": 0.061644562938920615,
+          "mean_log_loss": 0.22588725538205076,
+          "mean_unique_labels": 128
+        },
+        "replay": {
+          "mean_accuracy": 0.5197265625,
+          "mean_brier": 0.4230971282827838,
+          "mean_log_loss": 1.5784505661652668,
+          "mean_unique_labels": 36.8
+        },
+        "uncertainty": {
+          "mean_accuracy": 0.9162109375,
+          "mean_brier": 0.06871931906442037,
+          "mean_log_loss": 0.24233650595299394,
+          "mean_unique_labels": 128
+        },
+        "uniform": {
+          "mean_accuracy": 0.9607421875,
+          "mean_brier": 0.05451248599970883,
+          "mean_log_loss": 0.21194533017210734,
+          "mean_unique_labels": 128
+        }
+      },
+      "failure_guided_minus_frozen": 0.01171875,
+      "primary_mean_paired_gain": -0.0703125,
+      "primary_positive_seeds": 0,
+      "primary_seed_bootstrap_95_interval": [
+        -0.111328125,
+        -0.031640625
+      ],
+      "seeds": 10
+    },
+    "boolean_programs/composition": {
+      "arms": {
+        "failure_guided": {
+          "mean_accuracy": 0.6166666666666667,
+          "mean_brier": 0.30736554679025785,
+          "mean_log_loss": 1.2306061522024019,
+          "mean_unique_labels": 128
+        },
+        "fixed_curriculum": {
+          "mean_accuracy": 0.5677083333333334,
+          "mean_brier": 0.33176585078262055,
+          "mean_log_loss": 1.2047005215322895,
+          "mean_unique_labels": 128
+        },
+        "frozen": {
+          "mean_accuracy": 0.5625,
+          "mean_brier": 0.3359839528912243,
+          "mean_log_loss": 1.2246598348069544,
+          "mean_unique_labels": 32
+        },
+        "history_guided": {
+          "mean_accuracy": 0.6270833333333333,
+          "mean_brier": 0.2901974707937087,
+          "mean_log_loss": 1.0498358760564597,
+          "mean_unique_labels": 128
+        },
+        "replay": {
+          "mean_accuracy": 0.5569444444444445,
+          "mean_brier": 0.3854531048005654,
+          "mean_log_loss": 1.856492348132791,
+          "mean_unique_labels": 36.4
+        },
+        "uncertainty": {
+          "mean_accuracy": 0.5940972222222223,
+          "mean_brier": 0.33059257956401394,
+          "mean_log_loss": 1.4498696467487975,
+          "mean_unique_labels": 128
+        },
+        "uniform": {
+          "mean_accuracy": 0.6111111111111112,
+          "mean_brier": 0.2935534691823744,
+          "mean_log_loss": 1.0424782887068644,
+          "mean_unique_labels": 128
+        }
+      },
+      "failure_guided_minus_frozen": 0.05416666666666671,
+      "primary_mean_paired_gain": 0.00555555555555558,
+      "primary_positive_seeds": 5,
+      "primary_seed_bootstrap_95_interval": [
+        -0.016319444444444407,
+        0.029166666666666684
+      ],
+      "seeds": 10
+    },
+    "boolean_programs/final": {
+      "arms": {
+        "failure_guided": {
+          "mean_accuracy": 0.6572413793103448,
+          "mean_brier": 0.2825228116951454,
+          "mean_log_loss": 1.1799172283305936,
+          "mean_unique_labels": 128
+        },
+        "fixed_curriculum": {
+          "mean_accuracy": 0.6241379310344828,
+          "mean_brier": 0.2908690292924116,
+          "mean_log_loss": 1.046113754866703,
+          "mean_unique_labels": 128
+        },
+        "frozen": {
+          "mean_accuracy": 0.6586206896551724,
+          "mean_brier": 0.26474245097895,
+          "mean_log_loss": 0.9646463708221601,
+          "mean_unique_labels": 32
+        },
+        "history_guided": {
+          "mean_accuracy": 0.6565517241379311,
+          "mean_brier": 0.2632076500652003,
+          "mean_log_loss": 0.9423400336158064,
+          "mean_unique_labels": 128
+        },
+        "replay": {
+          "mean_accuracy": 0.5524137931034483,
+          "mean_brier": 0.39180852090063545,
+          "mean_log_loss": 1.953081488886516,
+          "mean_unique_labels": 36.4
+        },
+        "uncertainty": {
+          "mean_accuracy": 0.6551724137931034,
+          "mean_brier": 0.28099915998299857,
+          "mean_log_loss": 1.1678085981155066,
+          "mean_unique_labels": 128
+        },
+        "uniform": {
+          "mean_accuracy": 0.6413793103448275,
+          "mean_brier": 0.27132441082662806,
+          "mean_log_loss": 0.9376035585738097,
+          "mean_unique_labels": 128
+        }
+      },
+      "failure_guided_minus_frozen": -0.0013793103448276,
+      "primary_mean_paired_gain": 0.01586206896551724,
+      "primary_positive_seeds": 5,
+      "primary_seed_bootstrap_95_interval": [
+        -0.01586206896551724,
+        0.051724137931034475
+      ],
+      "seeds": 10
+    }
+  }
+}

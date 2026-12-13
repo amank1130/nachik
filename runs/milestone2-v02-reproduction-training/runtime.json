@@ -1,0 +1,246 @@
+{
+  "platform": "Windows",
+  "python": "3.13.14",
+  "timings": [
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.006742,
+        "fixed_curriculum": 0.005922,
+        "history_guided": 0.006734,
+        "replay": 0.004674,
+        "uncertainty": 0.011117,
+        "uniform": 0.006291
+      },
+      "seed": 307
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.009633,
+        "fixed_curriculum": 0.005345,
+        "history_guided": 0.006014,
+        "replay": 0.004366,
+        "uncertainty": 0.008134,
+        "uniform": 0.00929
+      },
+      "seed": 311
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.006547,
+        "fixed_curriculum": 0.005484,
+        "history_guided": 0.00711,
+        "replay": 0.004196,
+        "uncertainty": 0.005763,
+        "uniform": 0.005522
+      },
+      "seed": 313
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.006492,
+        "fixed_curriculum": 0.005681,
+        "history_guided": 0.00602,
+        "replay": 0.004143,
+        "uncertainty": 0.005578,
+        "uniform": 0.00533
+      },
+      "seed": 317
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.005505,
+        "fixed_curriculum": 0.006109,
+        "history_guided": 0.005623,
+        "replay": 0.004176,
+        "uncertainty": 0.005767,
+        "uniform": 0.005398
+      },
+      "seed": 331
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.005582,
+        "fixed_curriculum": 0.005318,
+        "history_guided": 0.005639,
+        "replay": 0.004745,
+        "uncertainty": 0.005336,
+        "uniform": 0.005675
+      },
+      "seed": 337
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.006043,
+        "fixed_curriculum": 0.005659,
+        "history_guided": 0.007676,
+        "replay": 0.004284,
+        "uncertainty": 0.005368,
+        "uniform": 0.005317
+      },
+      "seed": 347
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.010578,
+        "fixed_curriculum": 0.006428,
+        "history_guided": 0.00956,
+        "replay": 0.006828,
+        "uncertainty": 0.007811,
+        "uniform": 0.007688
+      },
+      "seed": 349
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.009126,
+        "fixed_curriculum": 0.005424,
+        "history_guided": 0.006223,
+        "replay": 0.0045,
+        "uncertainty": 0.006795,
+        "uniform": 0.007675
+      },
+      "seed": 353
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.005622,
+        "fixed_curriculum": 0.005984,
+        "history_guided": 0.005658,
+        "replay": 0.004426,
+        "uncertainty": 0.005837,
+        "uniform": 0.005454
+      },
+      "seed": 359
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.072679,
+        "fixed_curriculum": 0.063694,
+        "history_guided": 0.063609,
+        "replay": 0.10166,
+        "uncertainty": 0.092573,
+        "uniform": 0.062283
+      },
+      "seed": 307
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.065201,
+        "fixed_curriculum": 0.070826,
+        "history_guided": 0.063126,
+        "replay": 0.059579,
+        "uncertainty": 0.065276,
+        "uniform": 0.06295
+      },
+      "seed": 311
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.086813,
+        "fixed_curriculum": 0.064705,
+        "history_guided": 0.071097,
+        "replay": 0.076625,
+        "uncertainty": 0.134483,
+        "uniform": 0.063532
+      },
+      "seed": 313
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.062489,
+        "fixed_curriculum": 0.062224,
+        "history_guided": 0.065668,
+        "replay": 0.066649,
+        "uncertainty": 0.061596,
+        "uniform": 0.061429
+      },
+      "seed": 317
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.061848,
+        "fixed_curriculum": 0.081032,
+        "history_guided": 0.062721,
+        "replay": 0.080199,
+        "uncertainty": 0.061951,
+        "uniform": 0.064115
+      },
+      "seed": 331
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.116495,
+        "fixed_curriculum": 0.108,
+        "history_guided": 0.101441,
+        "replay": 0.101322,
+        "uncertainty": 0.09587,
+        "uniform": 0.083945
+      },
+      "seed": 337
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.108302,
+        "fixed_curriculum": 0.125819,
+        "history_guided": 0.083438,
+        "replay": 0.126127,
+        "uncertainty": 0.160708,
+        "uniform": 0.110827
+      },
+      "seed": 347
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.107684,
+        "fixed_curriculum": 0.074536,
+        "history_guided": 0.08224,
+        "replay": 0.072046,
+        "uncertainty": 0.068527,
+        "uniform": 0.126642
+      },
+      "seed": 349
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.073042,
+        "fixed_curriculum": 0.095344,
+        "history_guided": 0.064393,
+        "replay": 0.092017,
+        "uncertainty": 0.069478,
+        "uniform": 0.079307
+      },
+      "seed": 353
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.10756,
+        "fixed_curriculum": 0.079941,
+        "history_guided": 0.081615,
+        "replay": 0.094795,
+        "uncertainty": 0.097688,
+        "uniform": 0.101912
+      },
+      "seed": 359
+    }
+  ]
+}

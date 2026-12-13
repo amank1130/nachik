@@ -33,7 +33,15 @@ python -m nachik.milestone2 evaluate --run runs/local-m2-training --out runs/loc
 
 The training command saves model states, practice/candidate traces, cost ledgers, and fingerprints without reporting final accuracy. The separate evaluator rejects changed source/config/artifact commitments, unmatched budgets, or contaminated evaluation keys. Once final scores are read, do not tune on that evaluation and call it untouched.
 
-[Development report](runs/milestone2-v02-development/evaluation/report.md). This run showed mixed outcomes; final settings were not changed to improve its scores. These results do not automatically satisfy the broader phase-2 generalization gate.
+[Full milestone-2 findings and limitations](docs/milestone2-results.md) · [All policies and seeds](runs/milestone2-v02-final-evaluation/report.md) · [Development report](runs/milestone2-v02-development/evaluation/report.md).
+
+| Final evaluation, 10 seeds | Uniform | Failure-guided | Paired gain |
+|---|---:|---:|---:|
+| Arithmetic | 96.07% | 89.04% | -7.03 pp |
+| Boolean programs | 64.14% | 65.72% | +1.59 pp |
+| Boolean composition stress test | 61.11% | 61.67% | +0.56 pp |
+
+**No general advantage is established.** Arithmetic regressed; the paired-seed bootstrap intervals for the Boolean and composition gains include zero. Final settings were not changed after observing outcomes. All 22 tests pass, and a fresh-process rerun reproduced the deterministic training and final-evaluation artifacts exactly. The broader phase-2 generalization gate remains unmet.
 
 ## First recorded result
 
@@ -45,7 +53,7 @@ The training command saves model states, practice/candidate traces, cost ledgers
 
 Failure guidance gained 1.13 percentage points on average over uniform practice, with positive gains in 4 of 5 seeds. Both learning arms used 640 labels and 7,680 SGD updates per seed. This is a narrow synthetic-domain observation, not evidence of general AI improvement or contest performance.
 
-[Full report](runs/prototype-v01/report.md), [results and learned states](runs/prototype-v01/results.json), and [completion record](docs/prototype-status.md). All 7 integrity tests passed. A separate rerun reproduced the results, practice traces, and report byte for byte.
+[Full report](runs/prototype-v01/report.md), [results and learned states](runs/prototype-v01/results.json), and [completion record](docs/prototype-status.md). All 7 original integrity tests passed. A separate rerun reproduced the results, practice traces, and report byte for byte. These historical artifacts retain their original source hashes; use the corresponding original commit to reproduce those hashes exactly.
 
 ## Run locally
 

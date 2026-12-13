@@ -1,0 +1,19 @@
+{
+  "audited_selected_practice_labels": 11520,
+  "audited_shared_initial_labels": 640,
+  "candidate_attempts_per_trained_arm": 192,
+  "candidate_decision_records": 480,
+  "domain_seed_records": 20,
+  "label_calls_per_trained_arm": 128,
+  "note": "Post-experiment feedback rechecks are an audit, not training-budget calls. Timings excluded from exact reproduction.",
+  "registered_source_commit": "c5f6e8a80163b3b8647f81f432d64e43a4b2dbbb",
+  "reproduced_sha256": {
+    "candidates.jsonl": "db5a2b986f12317b2382f52aac04431edf68349ae2b03c55b17351d8b8730a93",
+    "practice.jsonl": "685c221313354f79489a5f9ab8901e22989092b6204ae7bdb7125342b5f9371e",
+    "report.md": "e01de7dc16ff0507db02a293c1db29495d60768e03d274cc5ac3ef324216a724",
+    "results.json": "49f8abefbb2346e3866227aff16f79ac9c56875684cb820ce80ea1cb157322b1",
+    "training.json": "8a6c72b632f49633ffb4d17de38bc322b79cd944daae06fbcbe782cc3396bba0"
+  },
+  "trained_policy_runs": 120,
+  "updates_per_trained_arm": 1536
+}
