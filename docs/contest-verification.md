@@ -1,6 +1,6 @@
 # Self-Teacher verification
 
-Checked December 13, 2026 (Asia/Kolkata). **Official page retrieved successfully: entries open. Nachik has not entered.**
+Checked December 13, 2026 (Asia/Kolkata). **Official page retrieved successfully: entries open. A preliminary entry email has been sent; acceptance and scoring are unconfirmed.**
 
 Source: https://bennylabs.org/prizes/self-teacher/
 
@@ -24,4 +24,4 @@ Current arithmetic/Boolean experiments are independent preliminary research. The
 
 Recommend investigating From Zero first because Nachik already studies small learners. Next: obtain the official checker/interface; isolate a feedback-only training API; add matched real-checker, coin-flip and untouched controls; preregister checker-query accounting and hidden evaluation; audit the entry size and absence of embedded task semantics. Do not invent a Tock interpreter from the page's description and call it official.
 
-No organizer has been contacted and no entry submitted. Publishing to GitHub does not enter the challenge.
+A preliminary entry email was sent successfully on December 13, 2026 under the entrant identity Nachik - amank1130. It disclosed that the prototype is not contest compliant and requested checker/interface access and eligibility clarification. Terminus Technologies was not mentioned in the email. No acceptance, eligibility determination, leaderboard placement, or official score has been confirmed.

@@ -16,7 +16,7 @@ The abstract learning-core mascot is Nachik's only logo. See the [brand foundati
 
 Prototype 0.1 established an offline, trainable arithmetic-classification experiment. Milestone 2 adds nonlinear Boolean programs, semantic duplicate protection, six curriculum controls, separate development/final evaluation, and a held-out composition stress test. These are small synthetic learners, not an LLM, an autonomous research system, or a verified contest entry.
 
-The [official Self-Teacher page has now been verified](docs/contest-verification.md): entries are open, but Nachik is not yet contest compliant and has not entered. Checker access and several implementation details remain unresolved. [Research and implementation plan](docs/research-plan.md).
+The [official Self-Teacher page has now been verified](docs/contest-verification.md): entries are open, but Nachik is not yet contest compliant. A preliminary entry email was sent on December 13, 2026; organizer acceptance and official scoring remain unconfirmed. Checker access and several implementation details remain unresolved. [Research and implementation plan](docs/research-plan.md).
 
 ## Milestone 2: cross-domain controls
 
@@ -98,4 +98,4 @@ All questions are variants of `a + b >= threshold`. The learner sees normalized 
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for experimental standards and development instructions. Code, documentation, and included assets are distributed under the [MIT License](LICENSE). Review the licenses of any models, data, or dependencies added in future work.
 
-Nachik is an independent project. No contest entry has been submitted or organizer contacted. The current prototype uses original code and the Python standard library. Its mascot concept was generated with an image-generation tool; see the provenance in the brand foundation.
+Nachik is an independent project. A preliminary Self-Teacher entry email was sent on December 13, 2026 as Nachik - amank1130, disclosing the current limitations and requesting official checker access. This does not establish acceptance or an official score. The current prototype uses original code and the Python standard library. Its mascot concept was generated with an image-generation tool; see the provenance in the brand foundation.
