@@ -46,17 +46,15 @@ The design uses a restrained geometric influence from Indian architecture. These
 
 The earlier human and turtle concepts are exploratory history. The approved direction is the abstract entity shown here.
 
-## Mascot, logo, and wordmark are different
+## One identity: the mascot is the logo
 
-**Mascot:** the expressive geometric entity. It can have several poses or animated states and appear in demonstrations, research explanations, onboarding, and project illustrations.
+The approved abstract mascot is Nachik's **only logo**. Use the [standalone transparent mascot](../assets/nachik-mascot.png) in identity placements. There is no separate geometric mark or wordmark logo.
 
-**Wordmark:** the written name “Nachik,” set in a consistent type treatment. The standalone SVG logo supplies the repository wordmark; the mascot concept board remains a separate illustration.
+The same entity can have exploring, checking, and learned states in demonstrations or animation. These are expressions of one mascot, not competing logos. The original concept sheet documents the design; use the clean standalone mascot for the project header.
 
-**Logo:** a fixed, reproducible identity mark. The repository's [horizontal SVG logo](../assets/nachik-logo.svg) combines a simplified geometric learning-core mark with the Nachik wordmark and tagline. The [standalone mark](../assets/nachik-mark.svg) is available separately. Both are editable vector assets, distinct from the detailed mascot sheet.
+The name “Nachik” may appear as ordinary accompanying text. It does not require a separate logo lockup. The earlier standalone SVG logo and simplified mark have been retired.
 
-**App icon:** a small, simplified representation designed for a square canvas and tiny sizes. The silhouette on the concept board is an exploration, not a validated final icon.
-
-The mascot and any future logo should share a recognizable geometric language while serving their different purposes.
+For app-icon placements, preserve the mascot's identity and check legibility at the intended size. The concept sheet's small silhouette remains a study rather than a separate approved mark.
 
 ## Public-facing wording
 
@@ -66,7 +64,7 @@ Nachik is an open-source AI research project investigating learning through self
 
 ### Name and mascot explanation
 
-Nachik takes its name from Nachiketa, the persistent seeker of knowledge in the Katha Upanishad. His spirit of questioning inspires our approach: ask, test, and learn. Our abstract mascot represents a learning core—strong interlocking forms surrounding a saffron center of discovery. Its pieces change arrangement as it explores, checks, and incorporates new understanding. The mascot is an expressive companion to the project; a separate, simplified logo will identify it consistently.
+Nachik takes its name from Nachiketa, the persistent seeker of knowledge in the Katha Upanishad. His spirit of questioning inspires our approach: ask, test, and learn. Our abstract mascot represents a learning core—strong interlocking forms surrounding a saffron center of discovery. Its pieces change arrangement as it explores, checks, and incorporates new understanding. This mascot is also Nachik's only logo, giving the project one consistent visual identity.
 
 ## First build milestone
 
@@ -96,5 +94,5 @@ File: `nachik-abstract-mascot-concept-04.png`.
 
 Created using the built-in image-generation tool, with the earlier mascot as a palette and personality reference. Prompt direction: an original nonliving geometric learning core; broad interlocking indigo forms, a suspended saffron center, a restrained mint correction segment, warm ivory background, and consistent exploring/checking/learned states. No face, limbs, living anatomy, or deity depiction.
 
-This raster concept establishes the art direction. Production assets will need deliberate vector construction, small-size checks, monochrome treatment, and animation specifications.
+The clean standalone file is `assets/nachik-mascot.png`, extracted from the approved hero concept with a transparent background. It serves as both mascot and logo. Future size variants or animation should retain this identity rather than introduce a separate mark.
 
