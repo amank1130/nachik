@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nachik · Python review</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f6ef;color:#202148;margin:auto;width:min(1080px,92%);font:16px/1.55 system-ui}
+header,section,footer{display:flex;align-items:center;gap:14px}header{padding:24px 0;border-bottom:1px solid #dcdcd7;font-size:24px;letter-spacing:-1px}
+img{width:62px}small{font:600 12px system-ui;letter-spacing:1px;background:#d9f4e6;border-radius:50px;padding:7px 13px}
+span{margin-left:auto;font:14px system-ui}h1{font-size:clamp(32px,5vw,60px);line-height:1.08;letter-spacing:-.05em;margin:48px 0 12px}
+p{max-width:72ch;color:#515474}section{align-items:stretch;margin:32px 0 20px}article{flex:1;min-width:0;background:white;border:1px solid #dfdfe6;border-radius:20px;padding:22px}
+textarea,pre{width:100%;padding:16px;font:14px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere;min-height:215px;background:#f4f5fa;color:#242750;border:0;border-radius:12px;margin:16px 0}
+pre{background:#22234c;color:#ceffe5}button{cursor:pointer;background:#36388a;color:white;border:0;padding:12px 18px;font:bold 14px system-ui;border-radius:10px}
+button+button{background:#eeeefa;color:#36388a}button:disabled{opacity:.5}footer{font-size:14px;color:#515474;margin-bottom:36px}
+@media(max-width:760px){section{display:block}article{margin-bottom:14px}span{display:none}}
+</style>
+<header><img src="/mascot.png" alt=""><strong>Nachik</strong><small>BETA</small><span>Python · Local review</span></header>
+<main><h1>When false still counts.</h1>
+<p>Could your function silently replace a valid input? Check how it handles an empty list, zero, or an object that evaluates to false.</p>
+<section><article><label for="source"><b>Python function</b></label>
+<textarea id="source" spellcheck="false">def collect(items, output=None):
+    output = output or []
+    output.extend(items)
+    return output</textarea>
+<button id="review">Review function</button> <button id="example">Load example</button></article>
+<article><b>Suggested change</b><pre id="result" aria-live="polite">Run a review to see a proposed diff.</pre>
+<button id="copy" disabled>Copy diff</button></article></section>
+<p id="note">Try the example with an empty output list. Should the function update that same list?</p>
+<footer>Runs locally. Your code is parsed without execution. Review every change before applying it.</footer></main>
+<script src="/app.js"></script></html>

@@ -16,6 +16,10 @@ The abstract learning-core mascot is Nachik's only logo. See the [brand foundati
 
 [Results and reproduction](docs/agent-pilot.md) cover two held-out more-itertools regressions repaired by a rule selected on one example. The new Benny Labs practice kit is available. Our first Tock student passed the size check but underperformed the frozen baseline. This supersedes earlier availability notes below.
 
+## [Try the local Python review beta](beta/README.md)
+
+Run `python beta/server.py` and open http://127.0.0.1:8765 to review one function. The public beta uses the published repair rule. Future core research and contest development continue privately.
+
 ## Current status
 
 Prototype 0.1 established an offline, trainable arithmetic-classification experiment. Milestone 2 adds nonlinear Boolean programs, semantic duplicate protection, six curriculum controls, separate development/final evaluation, and a held-out composition stress test. These are small synthetic learners, not an LLM, an autonomous research system, or a verified contest entry.
