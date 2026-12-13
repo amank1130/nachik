@@ -6,6 +6,10 @@ Source: https://bennylabs.org/prizes/self-teacher/
 
 Direct HTTPS returned HTTP 200; the web retrieval tool still failed. Earlier access failures were insufficient evidence about availability. A local HTML snapshot is retained outside the repository; SHA-256: `85e7f47d2b125684b861a9de3600978c3d65a3fdea6316a5cdd0a861c8b01710`.
 
+## Coding agent pilot and From Zero update
+
+[Results and reproduction](agent-pilot.md) cover two held-out more-itertools regressions repaired by a rule selected on one example. The new Benny Labs practice kit is available. Our first Tock student passed the size check but underperformed the frozen baseline. This supersedes earlier availability notes below.
+
 ## Verified rules summary
 
 - Prestige, no cash award. Rules may change; arrival-day rules apply.

@@ -1,0 +1,70 @@
+{
+  "learned": "present",
+  "training": "one",
+  "held_out": [
+    "bucket",
+    "all_unique"
+  ],
+  "cases": {
+    "one": {
+      "unchanged": {
+        "0": "ValueError",
+        "1": "pass",
+        "2": "pass",
+        "3": "pass"
+      },
+      "always": {
+        "0": "pass",
+        "1": "TypeError",
+        "2": "TypeError",
+        "3": "pass"
+      },
+      "present": {
+        "0": "pass",
+        "1": "pass",
+        "2": "pass",
+        "3": "pass"
+      },
+      "patch": "--- a/one\n+++ b/one\n@@ -50,6 +50,6 @@\n                 f'Expected exactly one item in iterable, but got {first!r}, '\n                 f'{second!r}, and perhaps more.'\n             )\n-            raise too_long or ValueError(msg)\n+            raise (too_long if too_long is not None else (ValueError(msg)))\n         return first\n-    raise too_short or ValueError('too few items in iterable (expected 1)')\n+    raise (too_short if too_short is not None else (ValueError('too few items in iterable (expected 1)')))\n"
+    },
+    "bucket": {
+      "unchanged": {
+        "0": "AssertionError",
+        "1": "pass",
+        "2": "pass"
+      },
+      "always": {
+        "0": "pass",
+        "1": "TypeError",
+        "2": "pass"
+      },
+      "present": {
+        "0": "pass",
+        "1": "pass",
+        "2": "pass"
+      },
+      "patch": "--- a/bucket\n+++ b/bucket\n@@ -46,7 +46,7 @@\n         self._it = iter(iterable)\n         self._key = key\n         self._cache = defaultdict(deque)\n-        self._validator = validator or (lambda x: True)\n+        self._validator = (validator if validator is not None else (lambda x: True))\n \n     def __contains__(self, value):\n         if not self._validator(value):\n"
+    },
+    "all_unique": {
+      "unchanged": {
+        "0": "AssertionError",
+        "1": "pass",
+        "2": "pass",
+        "3": "pass"
+      },
+      "always": {
+        "0": "pass",
+        "1": "TypeError",
+        "2": "TypeError",
+        "3": "pass"
+      },
+      "present": {
+        "0": "pass",
+        "1": "pass",
+        "2": "pass",
+        "3": "pass"
+      },
+      "patch": "--- a/all_unique\n+++ b/all_unique\n@@ -22,7 +22,7 @@\n     seenset_add = seenset.add\n     seenlist = []\n     seenlist_add = seenlist.append\n-    for element in map(key, iterable) if key else iterable:\n+    for element in map(key, iterable) if key is not None else iterable:\n         try:\n             if element in seenset:\n                 return False\n"
+    }
+  }
+}

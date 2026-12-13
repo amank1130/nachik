@@ -1,0 +1,15 @@
+# more-itertools def2dabea858b6ecb84ee0c52e6e07929f2c409c
+def test_falsy_custom_exception(self):
+    # An exception whose instances are falsy must still be raised, rather
+    # than being treated as "no custom exception given".
+    class FalsyError(Exception):
+        def __bool__(self):
+            return False
+
+    too_long = FalsyError('too many')
+    self.assertRaises(
+        FalsyError, lambda: mi.one(count(), too_long=too_long)
+    )
+
+    too_short = FalsyError('too few')
+    self.assertRaises(FalsyError, lambda: mi.one([], too_short=too_short))

@@ -12,11 +12,15 @@ Independent open-source AI research into self-generated practice, independent ve
 
 The abstract learning-core mascot is Nachik's only logo. See the [brand foundation](docs/brand-foundation.md), [visual identity assets](assets/README.md), and [original mascot concept sheet](assets/abstract-mascot-concept-04.png).
 
+## Coding agent pilot and From Zero update
+
+[Results and reproduction](docs/agent-pilot.md) cover two held-out more-itertools regressions repaired by a rule selected on one example. The new Benny Labs practice kit is available. Our first Tock student passed the size check but underperformed the frozen baseline. This supersedes earlier availability notes below.
+
 ## Current status
 
 Prototype 0.1 established an offline, trainable arithmetic-classification experiment. Milestone 2 adds nonlinear Boolean programs, semantic duplicate protection, six curriculum controls, separate development/final evaluation, and a held-out composition stress test. These are small synthetic learners, not an LLM, an autonomous research system, or a verified contest entry.
 
-The [official Self-Teacher page has now been verified](docs/contest-verification.md): entries are open, but Nachik is not yet contest compliant. A preliminary entry email was sent on December 13, 2026; organizer acceptance and official scoring remain unconfirmed. Checker access and several implementation details remain unresolved. [Research and implementation plan](docs/research-plan.md).
+The [official Self-Teacher page has now been verified](docs/contest-verification.md): entries are open, but Nachik is not yet contest compliant. A preliminary entry email was sent on December 13, 2026; organizer acceptance and official scoring remain unconfirmed. The practice kit is available. Official scoring remains pending. [Research and implementation plan](docs/research-plan.md).
 
 ## Checker-only learning: v03
 
@@ -31,7 +35,7 @@ python -m nachik.checker_experiment train --out runs/local-checker-training
 python -m nachik.checker_experiment evaluate --run runs/local-checker-training --out runs/local-checker-evaluation
 ```
 
-Official Tock integration, entry packaging and size audits, and official-environment controls remain pending. The current repository is a research release, not a certified contest payload.
+See the newer From Zero pilot above for practice integration and size checks. The current repository is a research release, not a certified contest payload.
 
 ## Milestone 2: cross-domain controls
 

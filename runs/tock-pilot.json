@@ -1,0 +1,69 @@
+{
+  "checker_sha256": "be92c8d0e1d0899f02ee81c7c81f2e3c0488e04d327620e834cb57c1f9b67160",
+  "entry_bytes": 1598,
+  "runs": [
+    {
+      "seed": 1,
+      "arm": "frozen",
+      "queries": 0,
+      "correct": 33,
+      "total": 200
+    },
+    {
+      "seed": 1,
+      "arm": "real",
+      "queries": 54859,
+      "correct": 28,
+      "total": 200
+    },
+    {
+      "seed": 1,
+      "arm": "coin",
+      "queries": 57390,
+      "correct": 33,
+      "total": 200
+    },
+    {
+      "seed": 2,
+      "arm": "frozen",
+      "queries": 0,
+      "correct": 21,
+      "total": 200
+    },
+    {
+      "seed": 2,
+      "arm": "real",
+      "queries": 54265,
+      "correct": 24,
+      "total": 200
+    },
+    {
+      "seed": 2,
+      "arm": "coin",
+      "queries": 57521,
+      "correct": 21,
+      "total": 200
+    },
+    {
+      "seed": 3,
+      "arm": "frozen",
+      "queries": 0,
+      "correct": 31,
+      "total": 200
+    },
+    {
+      "seed": 3,
+      "arm": "real",
+      "queries": 54580,
+      "correct": 25,
+      "total": 200
+    },
+    {
+      "seed": 3,
+      "arm": "coin",
+      "queries": 57249,
+      "correct": 31,
+      "total": 200
+    }
+  ]
+}

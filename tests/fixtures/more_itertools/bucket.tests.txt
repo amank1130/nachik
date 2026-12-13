@@ -1,0 +1,14 @@
+# more-itertools 67fcf640477c78605580f5ee703a54c73c1e7a8a
+def test_falsey_validator_is_honoured(self):
+    # A falsey callable is still a valid validator and must not be
+    # replaced by the default (see #1308).
+    class AllowedKeys(set):
+        def __call__(self, key):
+            return key in self
+
+    allowed = AllowedKeys()
+    self.assertFalse(allowed)  # Sanity: the validator itself is falsey
+    D = mi.bucket(iter([10, 20, 11, 21]), key=lambda x: x, validator=allowed)
+    self.assertEqual(list(D[10]), [])
+    self.assertNotIn(10, D)
+    self.assertEqual(set(D), set())
