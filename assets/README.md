@@ -1,5 +1,7 @@
 # Nachik mascot and logo
 
+**Nachik by Terminus Technologies**
+
 <img src="nachik-mascot.png" width="400" alt="Nachik abstract mascot, used as its only logo" />
 
 **The mascot is the logo.** Nachik has one visual identity: the approved abstract geometric learning core. There is no separate symbol or wordmark logo.

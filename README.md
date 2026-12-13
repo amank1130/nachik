@@ -1,5 +1,7 @@
 # Nachik
 
+**By Terminus Technologies**
+
 <p><img src="assets/nachik-mascot.png" width="320" alt="Nachik abstract learning-core mascot and logo" /></p>
 
 **Ask. Test. Learn.**

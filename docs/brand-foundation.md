@@ -4,6 +4,8 @@ Status: approved project name and abstract mascot direction; December 13, 2026.
 
 ## Project introduction
 
+Public attribution: **Nachik by Terminus Technologies**. Use this wording alongside the approved mascot, which remains the sole logo.
+
 Nachik is an independent open-source AI research project exploring how a system can generate its own practice, check its attempts independently, and use verified mistakes to guide further learning. Its first goal is to demonstrate measurable improvement on unseen tasks through reproducible experiments.
 
 **Nachik — Ask. Test. Learn.**
