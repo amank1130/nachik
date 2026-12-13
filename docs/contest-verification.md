@@ -20,7 +20,7 @@ No deadline, country/age eligibility, precise GPU specification, or executable c
 
 ## Nachik assessment and next milestone
 
-Current arithmetic/Boolean experiments are independent preliminary research. They are not contest scores or a submission-ready implementation: training consumes correct labels, uses local symbolic verifiers, lacks Tock/code tasks and coin-flip controls, and has no audited contest-sized entry.
+Historical v01/v02 experiments consume correct labels. The new [checker-only v03 milestone](checker-v03-results.md) implements accepted-proposal learning, frozen and matched-query coin-flip controls, and audited local synthetic results. It still lacks official Tock/code integration, an audited contest entry package, and official-environment evaluation. These are not contest scores. A fresh direct HTTP recheck found no checker/example download links; the page still describes their release as forthcoming.
 
 Recommend investigating From Zero first because Nachik already studies small learners. Next: obtain the official checker/interface; isolate a feedback-only training API; add matched real-checker, coin-flip and untouched controls; preregister checker-query accounting and hidden evaluation; audit the entry size and absence of embedded task semantics. Do not invent a Tock interpreter from the page's description and call it official.
 

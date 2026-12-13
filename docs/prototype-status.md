@@ -2,6 +2,8 @@
 
 Date: December 13, 2026. Scope: the first independent, offline Nachik prototype.
 
+Historical record: the bullets below describe prototype 0.1 at completion. For subsequent rule verification, preliminary submission, checker-only learning and controls, see [current contest status](contest-verification.md) and [v03 findings](checker-v03-results.md).
+
 - Contest verification attempted through official pages, exact searches, alternate URL forms, and a local HTTPS request. Self-Teacher requirements remain unverified; see the evidence matrix.
 - Concrete research and implementation plan saved before the first full run.
 - A working Python 3.13.14 runtime was located. No packages installed, network models downloaded, or paid APIs called.

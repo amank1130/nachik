@@ -18,6 +18,21 @@ Prototype 0.1 established an offline, trainable arithmetic-classification experi
 
 The [official Self-Teacher page has now been verified](docs/contest-verification.md): entries are open, but Nachik is not yet contest compliant. A preliminary entry email was sent on December 13, 2026; organizer acceptance and official scoring remain unconfirmed. Checker access and several implementation details remain unresolved. [Research and implementation plan](docs/research-plan.md).
 
+## Checker-only learning: v03
+
+The new learner receives only boolean checker feedback and learns from its own accepted proposals. It is tested against matched-query coin-flip and frozen controls on four-answer synthetic tasks, with no warm-start labels or pretrained weights.
+
+Across ten seeds, held-out accuracy is **44.90% real checker**, **26.69% coin flip**, and **25.52% frozen**. Per-seed adjusted gain is **+15.45 pp** (95% paired-seed bootstrap CI +12.21 to +18.14). Composition transfer is uncertain: +2.08 pp, CI -0.94 to +5.17. These are local synthetic results, not official contest scores.
+
+**35 tests pass.** An independent rerun reproduced training and evaluation artifacts byte for byte. [Protocol](docs/checker-v03-protocol.md) · [Findings and compliance gaps](docs/checker-v03-results.md) · [Run report](runs/checker-v03-evaluation/report.md) · [Reproduction audit](runs/checker-v03-verification.json).
+
+```sh
+python -m nachik.checker_experiment train --out runs/local-checker-training
+python -m nachik.checker_experiment evaluate --run runs/local-checker-training --out runs/local-checker-evaluation
+```
+
+Official Tock integration, entry packaging and size audits, and official-environment controls remain pending. The current repository is a research release, not a certified contest payload.
+
 ## Milestone 2: cross-domain controls
 
 The [registered protocol](docs/milestone2-protocol.md) and [configuration](configs/milestone2-v02.json) specify the experiment before final evaluation. Policies: uniform, failure-guided, uncertainty sampling, historical-error replay, ordinary-history-guided mutation, and a fixed curriculum, plus a frozen reference. Label calls, updates, and candidate-attempt budgets match across trained policies; replay has fewer unique tasks and is reported accordingly.

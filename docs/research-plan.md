@@ -98,4 +98,4 @@ Map verified official rules to tested interfaces and packaging. Reproduce from a
 
 ## Isolation
 
-Nachik has a dedicated source tree and imports no private code, datasets, or configuration from unrelated projects. The source release is independent of any contest entry. No organizer has been contacted and no entry submitted.
+Nachik has a dedicated source tree and imports no private code, datasets, or configuration from unrelated projects. The source release is independent of any contest entry. A preliminary entry was emailed as Nachik - amank1130 on December 13, 2026; acceptance and official scoring remain unconfirmed. The checker-only v03 milestone adds feedback-only learning and coin-flip controls; see checker-v03-results.md for results and remaining contest blockers.

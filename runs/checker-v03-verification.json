@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "protocol_commit": "b5405d578d4ae0f444f5dcab49a45725174330c7",
+  "python": "3.13.14",
+  "platform": "Windows",
+  "seeds": 10,
+  "queries_per_trained_arm": 2048,
+  "feedback_rows_audited_per_run": 40960,
+  "exact_reproduction_sha256": {
+    "training/training.json": "1869ef572986a2881d6c9d048c560510dc69639512536a10a760ca3eb4e5b940",
+    "training/manifest.json": "f91191793f3ee11938b621a47b5fc6bf3f883b162863a9928197d50d2bade672",
+    "evaluation/results.json": "fda974a9b92aca5fd8639590c584f8805f26719ceb6af7204fb9dc9331643612",
+    "evaluation/report.md": "5ede2bc4b5c5fa6c41591aeb6590d5a46ade86194743ba143e5db30bfa892f60"
+  }
+}
