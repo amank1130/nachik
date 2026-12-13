@@ -1,0 +1,10 @@
+{
+  "python": "3.13.14",
+  "platform": "Windows",
+  "elapsed_seconds": 2.865,
+  "artifacts_sha256": {
+    "results.json": "b4c5496b17032d3808c1557992268b94c1c3bb94ffaab93b83b484f1231b4708",
+    "practice.jsonl": "96aff7b69b1ae3d2d72b4900546c253e681d13f0a32844972f229cf4425b5c9c",
+    "report.md": "34633d461e8991d512f04f45b6f699aa8e221019d1309fc912288fdc91244eba"
+  }
+}

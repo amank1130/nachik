@@ -1,0 +1,10 @@
+[project]
+name = "nachik-research"
+version = "0.1.0"
+description = "Offline experiments in verified, failure-guided self-practice"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[tool.nachik]
+stage = "local research prototype; contest eligibility unverified"
