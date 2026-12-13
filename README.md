@@ -1,12 +1,16 @@
 # Nachik
 
+![Nachik logo](assets/nachik-logo.svg)
+
 **Ask. Test. Learn.**
 
 Python 3.11+ · Standard library only · [MIT License](LICENSE)
 
 Independent open-source AI research into self-generated practice, independent verification, and learning from mistakes. Nachik is named after Nachiketa, the persistent seeker of knowledge in the Katha Upanishad.
 
-The abstract mascot is an expressive geometric learning core. It is distinct from a final logo, which has not yet been designed. See [brand foundation](docs/brand-foundation.md) and [mascot](assets/abstract-mascot-concept-04.png).
+The abstract mascot is an expressive geometric learning core. The separate SVG logo simplifies its geometry into a fixed identity. See the [brand foundation](docs/brand-foundation.md) and [visual identity assets](assets/README.md).
+
+<p><img src="assets/abstract-mascot-concept-04.png" width="640" alt="Nachik abstract mascot: exploring, checking, and learning" /></p>
 
 ## Current status
 

@@ -50,9 +50,9 @@ The earlier human and turtle concepts are exploratory history. The approved dire
 
 **Mascot:** the expressive geometric entity. It can have several poses or animated states and appear in demonstrations, research explanations, onboarding, and project illustrations.
 
-**Wordmark:** the written name “Nachik,” set in a consistent type treatment. The typography on the concept board is provisional.
+**Wordmark:** the written name “Nachik,” set in a consistent type treatment. The standalone SVG logo supplies the repository wordmark; the mascot concept board remains a separate illustration.
 
-**Logo:** a fixed, reproducible identity mark, potentially combining a simplified symbol with the wordmark. A production logo has not yet been designed or approved. The detailed mascot sheet is not the final logo.
+**Logo:** a fixed, reproducible identity mark. The repository's [horizontal SVG logo](../assets/nachik-logo.svg) combines a simplified geometric learning-core mark with the Nachik wordmark and tagline. The [standalone mark](../assets/nachik-mark.svg) is available separately. Both are editable vector assets, distinct from the detailed mascot sheet.
 
 **App icon:** a small, simplified representation designed for a square canvas and tiny sizes. The silhouette on the concept board is an exploration, not a validated final icon.
 

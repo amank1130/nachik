@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Nachik mark</title>
+  <desc id="desc">Three indigo forms surround a saffron diamond, with a mint correction segment.</desc>
+  <path fill="#28294B" d="M128 20 221 86 201 119 128 67 55 119 35 86Z"/>
+  <path fill="#373858" d="M30 98 66 123 47 182 111 182 111 224 23 224 8 196Z"/>
+  <path fill="#48476B" d="m226 98 22 98-15 28h-88v-42h64l-19-59Z"/>
+  <path fill="#A7DCC5" d="m163 45 58 41-20 33-14-10 11-19-46-32Z"/>
+  <path fill="#EFA63C" d="m128 96 37 42-37 42-37-42Z"/>
+  <path fill="#CD7D26" d="m128 138 37 0-37 42Z"/>
+  <path fill="#F7C66D" d="m128 96 0 42-37 0Z"/>
+</svg>
