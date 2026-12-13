@@ -57,6 +57,8 @@ Machine-readable configuration: `configs/prototype-v01.json`.
 
 ## Phase 2 — generalization and ablations
 
+The next bounded milestone is implemented in the [v0.2 experiment contract](milestone2-protocol.md): arithmetic plus Boolean programs, six curriculum controls, separate development/final stages, and an out-of-grammar function stress test. This is progress within phase 2; the broader generalization gate below still requires evidence.
+
 - Add structurally different checkable domains: finite-state transitions, small Boolean programs, and arithmetic procedures. Separate exact-instance holdouts from held-out rules or program compositions.
 - Compare failure-guided mutation with uncertainty sampling, repeated failure replay, and fixed curricula, matched on label calls, attempts, update count, and compute where practical.
 - Separate the effect of better task selection from simply seeing more difficult examples. Add a shuffled or irrelevant failure-bank control.

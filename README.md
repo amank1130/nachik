@@ -12,9 +12,28 @@ The abstract learning-core mascot is Nachik's only logo. See the [brand foundati
 
 ## Current status
 
-Prototype 0.1 is an offline, trainable arithmetic-classification experiment. It compares failure-guided new practice with random practice at equal label and update budgets. It is not an LLM, an autonomous research system, or a verified contest entry.
+Prototype 0.1 established an offline, trainable arithmetic-classification experiment. Milestone 2 adds nonlinear Boolean programs, semantic duplicate protection, six curriculum controls, separate development/final evaluation, and a held-out composition stress test. These are small synthetic learners, not an LLM, an autonomous research system, or a verified contest entry.
 
 The [Self-Teacher requirements could not be verified](docs/contest-verification.md). No deadline, eligibility, prize, scoring rule, or compliance claim is assumed. [Research and implementation plan](docs/research-plan.md).
+
+## Milestone 2: cross-domain controls
+
+The [registered protocol](docs/milestone2-protocol.md) and [configuration](configs/milestone2-v02.json) specify the experiment before final evaluation. Policies: uniform, failure-guided, uncertainty sampling, historical-error replay, ordinary-history-guided mutation, and a fixed curriculum, plus a frozen reference. Label calls, updates, and candidate-attempt budgets match across trained policies; replay has fewer unique tasks and is reported accordingly.
+
+The Boolean task uses a small neural network instead of the arithmetic linear classifier. Truth-equivalent Boolean expressions share split keys, and the composition test excludes all truth functions seen under the training grammars.
+
+Run each stage into a fresh directory:
+
+```sh
+python -m unittest discover -s tests -v
+python -m nachik.milestone2 develop --out runs/local-m2-development
+python -m nachik.milestone2 train --out runs/local-m2-training
+python -m nachik.milestone2 evaluate --run runs/local-m2-training --out runs/local-m2-evaluation
+```
+
+The training command saves model states, practice/candidate traces, cost ledgers, and fingerprints without reporting final accuracy. The separate evaluator rejects changed source/config/artifact commitments, unmatched budgets, or contaminated evaluation keys. Once final scores are read, do not tune on that evaluation and call it untouched.
+
+[Development report](runs/milestone2-v02-development/evaluation/report.md). This run showed mixed outcomes; final settings were not changed to improve its scores. These results do not automatically satisfy the broader phase-2 generalization gate.
 
 ## First recorded result
 

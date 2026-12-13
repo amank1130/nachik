@@ -1,0 +1,78 @@
+{
+  "platform": "Windows",
+  "python": "3.13.14",
+  "timings": [
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.005662,
+        "fixed_curriculum": 0.005616,
+        "history_guided": 0.006274,
+        "replay": 0.004368,
+        "uncertainty": 0.011228,
+        "uniform": 0.005451
+      },
+      "seed": 211
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.005655,
+        "fixed_curriculum": 0.005524,
+        "history_guided": 0.005527,
+        "replay": 0.004561,
+        "uncertainty": 0.005593,
+        "uniform": 0.006128
+      },
+      "seed": 223
+    },
+    {
+      "domain": "arithmetic",
+      "seconds_by_policy": {
+        "failure_guided": 0.006008,
+        "fixed_curriculum": 0.006516,
+        "history_guided": 0.005636,
+        "replay": 0.004227,
+        "uncertainty": 0.005853,
+        "uniform": 0.005394
+      },
+      "seed": 227
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.06359,
+        "fixed_curriculum": 0.070531,
+        "history_guided": 0.075048,
+        "replay": 0.065444,
+        "uncertainty": 0.06376,
+        "uniform": 0.067174
+      },
+      "seed": 211
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.06402,
+        "fixed_curriculum": 0.065424,
+        "history_guided": 0.067368,
+        "replay": 0.063932,
+        "uncertainty": 0.067165,
+        "uniform": 0.063582
+      },
+      "seed": 223
+    },
+    {
+      "domain": "boolean_programs",
+      "seconds_by_policy": {
+        "failure_guided": 0.06565,
+        "fixed_curriculum": 0.062452,
+        "history_guided": 0.066534,
+        "replay": 0.064114,
+        "uncertainty": 0.066035,
+        "uniform": 0.062019
+      },
+      "seed": 227
+    }
+  ]
+}

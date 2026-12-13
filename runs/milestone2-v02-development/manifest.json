@@ -1,0 +1,18 @@
+{
+  "config_sha256": "d0dc06d6d3b35be4b4858427c36ba51daccc564962901bc595f32e02753e3605",
+  "files_sha256": {
+    "candidates.jsonl": "e7a9f3cfe7cac87a69fcacfd272ae0bac75e45c9e7f910758cf93ffd1fe8dc7c",
+    "practice.jsonl": "e82a793091b0f31193fc686cbf8cbb7fda47c9b316e0f8b3ae47160538b08037",
+    "training.json": "803922217f3a9fab8ab266602e01dd22f2f845aa11a86e4b904cb02da47a5f9c"
+  },
+  "source_sha256": {
+    "__init__.py": "c0226d8ab6329707aa506d2c766d61ad7327afc49957d4a1ebb90c1dc1d3c02d",
+    "__main__.py": "176f1ded97e3b6b253047a70cc6e24924df7ada1fec18b46936f8c729c431675",
+    "domain.py": "9d492b4ed4d1b824b23b49d6d7e1f7c8fcc0bd36e8ea959bc551ad73c7708162",
+    "domains_v02.py": "b6c3faa167fcab4c5ea233390e3e809c3fd4a90a587b7d60896670954aa7e0d0",
+    "experiment.py": "a0bc5afe58dd64e6efad87fbd7a9e28303ecc645fdb5c4ff3d732255a8a80c62",
+    "learner.py": "6f348de6aca8ed5f9d6319fc95b0dc1f0f562337854a6ab91c0dcfd8129081b1",
+    "milestone2.py": "c0c20eb3c1134eeef742576c0ef1e46309f5abf0a04597ed8b8c64906ace12ba",
+    "students_v02.py": "f629bc75021594428c07e18b5746337047bc058d67adfd152a47681b3ece5cb9"
+  }
+}
