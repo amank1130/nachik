@@ -20,7 +20,7 @@ class BetaTests(unittest.TestCase):
             t = Thread(target=server.serve_forever, daemon=True)
             t.start()
             try:
-                for path, status in [("/", 200), ("/app.js", 200), ("/mascot.png", 200),
+                for path, status in [("/", 200), ("/app.js", 200), ("/mascot.png", 404),
                                      ("/../README.md", 404), ("/.git/config", 404)]:
                     c = HTTPConnection(HOST, server.server_port, timeout=4)
                     c.request("GET", path)

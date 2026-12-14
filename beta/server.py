@@ -44,8 +44,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         files = {"/": ("beta/index.html", "text/html; charset=utf-8"),
-                 "/app.js": ("beta/app.js", "text/javascript; charset=utf-8"),
-                 "/mascot.png": ("assets/nachik-mascot.png", "image/png")}
+                 "/app.js": ("beta/app.js", "text/javascript; charset=utf-8")}
         if self.path not in files:
             return self.reply(404, {})
         path, mime = files[self.path]
