@@ -29,7 +29,7 @@ If the caller passes an empty list, the function creates a different list. If th
 
 Some functions intentionally treat empty values as missing. Check the intended behavior before accepting a suggestion. The beta uses a fixed rule and does not learn from your snippets.
 
-[Beta guide](beta/README.md) · [Why Nachik](docs/brand-foundation.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
+[Beta guide](beta/README.md) · [Why Nachik](docs/brand-foundation.md) · [Contributing](CONTRIBUTING.md) · [MITNC-1.0 license](LICENSE)
 
 ## Research archive
 
@@ -39,3 +39,15 @@ The original open-source prototype remains available for reproducibility. New re
 - [Checker-only learning](docs/checker-v03-results.md)
 - [Cross-domain experiments](docs/milestone2-results.md)
 - [First prototype](docs/prototype-status.md)
+
+## License
+
+This revision uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+for Nachik-owned work. Section 2 excludes Anthropic and other specified
+parties and applies to downstream redistribution. This is a source-available
+license with restrictions beyond standard MIT.
+
+Earlier copies released under [MIT](LICENSE-MIT) retain those terms.
+Third-party material retains its own licenses and notices.
+
+[License source](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
