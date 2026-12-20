@@ -15,7 +15,7 @@ Choose a fresh output directory. Recorded runs are evidence; do not overwrite th
 
 For a change to the learning method, state the hypothesis, fix the configuration before evaluating it, and retain all seeds and outcomes. Keep development feedback separate from final evaluation. Report labels, attempts, updates, compute, and any checker disagreements. Never describe this small classifier as a language model or autonomous researcher.
 
-Before proposing a pull request, run the integrity tests, describe what changed and how it was checked, and explain any effect on previous results. Contributions are licensed under the repository's MIT License.
+Before proposing a pull request, run the integrity tests, describe what changed and how it was checked, and explain any effect on previous results. Contributions are licensed under the repository's [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 ## Privacy
 

@@ -3,7 +3,8 @@ name = "nachik-research"
 version = "0.1.0"
 description = "Local Python code review beta for recurring coding mistakes"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE", "LICENSE-MIT", "tests/fixtures/more_itertools/LICENSE"]
 dependencies = []
 
 [tool.nachik]
