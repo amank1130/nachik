@@ -16,3 +16,11 @@ The name is short, easy to say, and suited to a project that may grow beyond its
 - [Nachik name reference](https://www.hindunames.in/names/nachik): records Nachik as a short form of Nachiketa. This supports the shortened form only; numerological claims on that page are not part of our rationale.
 
 Indian philosophical tradition supplies cultural inspiration for the identity. Claims about the AI system will be supported by experimental evidence.
+
+## The mascot is the logo
+
+<img src="../assets/nachik-mascot.png" width="140" alt="Interlocking indigo forms around a saffron center with a mint accent">
+
+The saffron center represents the question a person brings to Nachik. The indigo forms represent the checks around it. The mint segment marks a correction. The geometric design gives the project a recognizable identity without depicting Nachiketa or a deity.
+
+The [transparent mascot](../assets/nachik-mascot.png) is the sole project mark. It comes from the original AI-generated concept published with the prototype.
